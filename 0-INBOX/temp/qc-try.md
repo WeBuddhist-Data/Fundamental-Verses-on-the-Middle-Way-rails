@@ -1,17 +1,10 @@
 # TOC tree vs. source QC report
 
-issues: 332
+issues: 265
 
 ## Issues
 
-- 1.1.2 གཉིས་པ་སྒྲ་བཤད་པའི་དོན་: title attested in the source but not near pointer [[29]] (found near line 20) — possible cursor loss
-- 1.1.2.2.2 གཉིས་པ་སྤྱིར་འགྲོ་བ་ལྔའི་འཁོར་བར་ལྟུང་བ་: title attested in the source but not near pointer [[38]] (found near line 31) — possible cursor loss
 - 1.1.3 གསུམ་པ་སྐབས་ཀྱི་ཆོས་ངོས་གཟུང་བ་: title attested in the source but not near pointer [[43]] (found near line 20) — possible cursor loss
-- 1.1.3.1.2 གཉིས་པ་མཚོན་བྱའི་སྒྲའི་དོན་: title attested in the source but not near pointer [[50]] (found near line 43) — possible cursor loss
-- 1.1.3.1.3 གསུམ་པ་མཚན་གཞིའི་རབ་ཏུ་དབྱེ་བ་: title attested in the source but not near pointer [[52]] (found near line 43) — possible cursor loss
-- 1.1.3.2 དེའི་དོན་ངེས་པར་འགྲེལ་པའི་བསྟན་བཅོས་: title attested in the source but not near pointer [[60]] (found near line 43) — possible cursor loss
-- 1.1.3.2.2 གཉིས་པ་མཚོན་བྱའི་སྒྲའི་དོན་: title attested in the source but not near pointer [[70]] (found near line 43) — possible cursor loss
-- 1.1.3.2.3 གསུམ་པ་མཚན་གཞིའི་དབྱེ་བ་: title attested in the source but not near pointer [[84]] (found near line 60) — possible cursor loss
 - 1.1.3.3.1.2.2 གཉིས་པ་དཀོན་མཆོག་གསུམ་གྱི་རྟེན་འཛུགས་པ་: title attested in the source but not near pointer [[114]] (found near line 110) — possible cursor loss
 - 1.1.3.3.1.3.2 གཉིས་པ་འཇིག་རྟེན་ལ་གྲགས་པའི་སྒོ་ནས་: title attested in the source but not near pointer [[118]] (found near line 114) — possible cursor loss
 - 1.1.3.3.1.3.3 གསུམ་པ་སངས་རྒྱས་ཀྱིས་མདོ་རྒྱུད་དུ་མ་ལས་བ: title attested in the source but not near pointer [[120]] (found near line 114) — possible cursor loss
@@ -19,287 +12,223 @@ issues: 332
 - 1.1.3.3.3.2 གཉིས་པ་ཕྱོགས་གང་དུ་གཏོགས་པ་: title attested in the source but not near pointer [[230]] (found near line 226) — possible cursor loss
 - 1.1.3.3.3.3 གསུམ་པ་བསྟན་འཆོས་ཀྱི་ལུས་ངོས་གཟུང་བ་: title attested in the source but not near pointer [[234]] (found near line 226) — possible cursor loss
 - 1.2.2 གཉིས་པ་ཉན་པ་པོས་ཇི་ལྟར་མཉན་པའི་ཚུལ་: title attested in the source but not near pointer [[249]] (found near line 236) — possible cursor loss
-- 1.2.2.2 གཉིས་པ་དེས་ཇི་ལྟར་མཉན་པའི་ཚུལ་: title attested in the source but not near pointer [[263]] (found near line 249) — possible cursor loss
 - 2.1.1.1.3 གསུམ་པ་གཞུང་ཡི་གེར་བཀོད་པའི་དགོས་པ་: title attested in the source but not near pointer [[271]] (found near line 267) — possible cursor loss
-- 2.1.1.3.2.3.1.2.2 གཉིས་པ་གྲངས་ངེས་པའི་ཚུལ་བསམ་པ་: title attested in the source but not near pointer [[337]] (found near line 313) — possible cursor loss
-- 2.1.1.3.2.3.1.2.3 གསུམ་པ་གོ་རིམ་མི་འཐད་པ་སྤང་བ་: title attested in the source but not near pointer [[339]] (found near line 313) — possible cursor loss
 - 2.1.2 ཤུགས་ལ་བསྟན་པའི་དོན་དུ་བཤད་པའི་ཚུལ་: title attested in the source but not near pointer [[384]] (found near line 267) — possible cursor loss
 - 2.1.2.2.3 གསུམ་པ་བསྟན་པའི་དགོས་འབྲེལ་བཞི་ཉིད་དུ་གྲ: title attested in the source but not near pointer [[412]] (found near line 402) — possible cursor loss
 - 2.2.1.1.1.2 ཁྱད་པར་གྱི་གཞི་རྟེན་ཅིང་འབྲེལ་པར་འབྱུང་བ: title attested in the source but not near pointer [[430]] (found near line 418) — possible cursor loss
 - 2.2.1.1.1.3 ཁྱད་པར་ཅན་དེ་རྟོགས་པའི་འབྲས་བུ་བསྟན་པ་: title attested in the source but not near pointer [[430]] (found near line 418) — possible cursor loss
-- 2.2.1.2.2 གཉིས་པ་མཚན་ཉིད་གནས་པའི་རྟེན་མཚན་གཞི་ངོས་: title attested in the source but not near pointer [[439]] (found near line 432) — possible cursor loss
 - 2.2.2.1.2.1.1.3 གསུམ་པ་དབུ་མ་པ་ལ་དམ་བཅའ་མེད་པ་དང་འགལ་བ་ས: title attested in the source but not near pointer [[549]] (found near line 545) — possible cursor loss
-- 2.2.2.1.2.1.2.1.1.2 གཉིས་པ་སྐྱེ་ན་ཧ་ཅང་ཐལ་བ་: title attested in the source but not near pointer [[574]] (found near line 565) — possible cursor loss
 - 2.2.2.1.2.1.2.1.2 གཉིས་པ་མ་དཔྱད་པ་འཇིག་རྟེན་གྱི་ངོར་དགག་པ་: title attested in the source but not near pointer [[584]] (found near line 565) — possible cursor loss
 - 2.2.2.1.2.1.2.2.1.2 གཉིས་པ་རྫས་གཞན་ལ་སྐྱེ་བ་དགག་པ་: title attested in the source but not near pointer [[623]] (found near line 607) — possible cursor loss
-- 2.2.2.1.2.1.2.2.1.2.1.2.1.2 གཉིས་པ་བརྗོད་པའི་རྒྱུ་མཚན་དགག་པ་: title attested in the source but not near pointer [[634]] (found near line 627) — possible cursor loss
 - 2.2.2.1.2.1.2.2.1.2.1.2.1.2.3 གསུམ་པ་ཆོས་ཉིད་ལན་དུ་མི་རུང་བ་: title attested in the source but not near pointer [[645]] (found near line 634) — possible cursor loss
 - 2.2.2.1.2.1.2.2.2 གཉིས་པ་འཇིག་རྟེན་པའི་ངོར་དགག་པ་: title attested in the source but not near pointer [[689]] (found near line 607) — possible cursor loss
-- 2.2.2.1.2.1.2.3.2 གཉིས་པ་མ་བཤད་པའི་རིགས་པས་དགག་པ་: title attested in the source but not near pointer [[716]] (found near line 709) — possible cursor loss
-- 2.2.2.1.2.1.2.4.2 གཉིས་པ་འབྲས་བུའི་ཆེད་དུ་རྒྱུ་ལ་འབད་པ་དོན: title attested in the source but not near pointer [[740]] (found near line 733) — possible cursor loss
-- 2.2.2.1.2.1.2.4.3 གསུམ་པ་ཤེས་པའི་གཟུང་ཡུལ་དུ་མི་སྣང་བར་ཐལ་: title attested in the source but not near pointer [[749]] (found near line 733) — possible cursor loss
 - 2.2.2.1.2.1.3 གསུམ་པ་བཀག་པ་ལ་སྐྱོན་སྤང་བ་: title attested in the source but not near pointer [[779]] (found near line 529) — possible cursor loss
-- 2.2.2.1.2.1.3.2 གཉིས་པ་མཐའ་བཞིའི་སྐྱེ་བ་བཀག་པས་ཀུན་རྫོབ་: title attested in the source but not near pointer [[799]] (found near line 779) — possible cursor loss
 - 2.2.2.1.2.2 གཞན་ལས་སྐྱེ་བ་བྱེ་བྲག་ཏུ་དགག་པ་: title attested in the source but not near pointer [[808]] (found near line 529) — possible cursor loss
 - 2.2.2.1.2.2.1.2.2 གཉིས་པ་བྱ་བ་གཞན་དུ་གྱུར་པ་ལས་སྐྱེ་བ་དགག་: title attested in the source but not near pointer [[824]] (found near line 818) — possible cursor loss
 - 2.2.2.1.2.2.1.2.3 གསུམ་པ་རྐྱེན་གྱི་རྒྱུ་མཚན་སྤྱིར་དགག་པ་: title attested in the source but not near pointer [[828]] (found near line 818) — possible cursor loss
 - 2.2.2.1.2.2.1.2.4 བཞི་པ་རྐྱེན་བཞི་སོ་སོའི་མཚན་ཉིད་བྱེ་བྲག་: title attested in the source but not near pointer [[841]] (found near line 818) — possible cursor loss
 - 2.2.2.1.2.2.2.2 གཉིས་པ་རྐྱེན་གྱི་རང་བཞིན་ཡིན་མིན་སྐྱེ་བ་: title attested in the source but not near pointer [[863]] (found near line 855) — possible cursor loss
 - 2.2.2.1.2.2.2.3 གསུམ་པ་དེས་གྲུབ་པའི་དོན་: title attested in the source but not near pointer [[872]] (found near line 855) — possible cursor loss
-- 2.2.2.2.2.1.1.2 གཉིས་པ་བྱེ་བྲག་ཏུ་འགྲོ་བཞིན་པ་ལ་འགྲོ་བ་ད: title attested in the source but not near pointer [[882]] (found near line 878) — possible cursor loss
 - 2.2.2.2.2.1.1.2.2 གཉིས་པ་བྱ་བའི་ཚིག་དང་འབྲེལ་ན་ལས་ཀྱི་ཚིག་: title attested in the source but not near pointer [[890]] (found near line 884) — possible cursor loss
 - 2.2.2.2.2.1.1.2.3 གསུམ་པ་གཉི་ག་དང་འབྲེལ་ན་ཧ་ཅང་ཐལ་བ་: title attested in the source but not near pointer [[894]] (found near line 884) — possible cursor loss
 - 2.2.2.2.2.1.2.3 གསུམ་པ་བྱེ་བྲག་ཏུ་འགྲོ་བ་པོ་འགྲོ་བ་དགག་པ: title attested in the source but not near pointer [[904]] (found near line 900) — possible cursor loss
-- 2.2.2.2.2.1.2.3.2 གཉིས་པ་བྱེད་པ་པོའི་ཚིག་དང་འབྲེལ་ན་བྱ་བའི: title attested in the source but not near pointer [[908]] (found near line 904) — possible cursor loss
-- 2.2.2.2.2.1.2.3.3 གསུམ་པ་གཉི་ག་དང་འབྲེལ་ན་ཧ་ཅང་ཐལ་བ་: title attested in the source but not near pointer [[912]] (found near line 884) — possible cursor loss
-- 2.2.2.2.2.1.3.1.2 གཉིས་པ་བརྩམ་བྱའི་ལས་ཉིད་མ་གྲུབ་པས་རྩོམ་པ: title attested in the source but not near pointer [[918]] (found near line 914) — possible cursor loss
-- 2.2.2.3.2.2.1.1.1.2 མ་ངེས་པ་སྤང་བ་: title attested in the source but not near pointer [[1032]] (found near line 1023) — possible cursor loss
 - 2.2.2.3.2.2.1.1.2 གཉིས་པ་ལྟ་བའི་རང་བཞིན་ཡིན་མ་ཡིན་ལ་དཔྱད་པ: title attested in the source but not near pointer [[1043]] (found near line 1023) — possible cursor loss
-- 2.2.2.3.2.2.1.2.2 གཉིས་པ་སྔར་མ་བཤད་པའི་རིགས་པས་དགག་པ་: title attested in the source but not near pointer [[1053]] (found near line 1045) — possible cursor loss
-- 2.2.2.3.2.2.1.2.3 གསུམ་པ་ལྟ་བ་པོ་བཀག་པས་གྲུབ་པའི་དོན་: title attested in the source but not near pointer [[1062]] (found near line 1045) — possible cursor loss
 - 2.2.2.3.2.2.2 དེ་གཞན་ལ་བསྒྲེ་བ་: title attested in the source but not near pointer [[1070]] (found near line 1023) — possible cursor loss
 - 2.2.2.4.1.1 ཟབ་མོ་མདོའི་འབྲེལ་: title attested in the source but not near pointer [[1098]] (found near line 876) — possible cursor loss
-- 2.2.2.4.2.1.2.2 གཉིས་པ་རྒྱུ་མེད་ཀྱི་འབྲས་བུ་དགག་པ་: title attested in the source but not near pointer [[1121]] (found near line 1117) — possible cursor loss
-- 2.2.2.4.2.1.2.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1123]] (found near line 523) — possible cursor loss
 - 2.2.2.4.2.1.3 གསུམ་པ་འདྲ་མི་འདྲའི་རྒྱུ་འབྲས་དགག་པ་: title attested in the source but not near pointer [[1125]] (found near line 1109) — possible cursor loss
 - 2.2.2.4.2.3 གསུམ་པ་ཞར་ལ་རྩོད་པའི་ཐབས་ཁྱད་པར་ཅན་ལ་གདམ: title attested in the source but not near pointer [[1129]] (found near line 1107) — possible cursor loss
 - 2.2.2.5.1.1 ཟབ་མོ་མདོའི་འབྲེལ་: title attested in the source but not near pointer [[1145]] (found near line 876) — possible cursor loss
-- 2.2.2.5.2.1.1.1.2 གཉིས་པ་འཇུག་པ་མེད་པ་མཚན་གཞིར་མི་རུང་བ་: title attested in the source but not near pointer [[1160]] (found near line 1154) — possible cursor loss
 - 2.2.2.5.2.1.2.3 གསུམ་པ་དེའི་འཛིན་པ་མ་གྲུབ་པ་: title attested in the source but not near pointer [[1170]] (found near line 1166) — possible cursor loss
 - 2.2.2.5.2.2 དེ་ཁམས་གཞན་ལ་བསྒྲེ་བ་: title attested in the source but not near pointer [[1186]] (found near line 1154) — possible cursor loss
-- 2.2.2.6.2.1.2 གཉིས་པ་ལྷན་ཅིག་འབྱུང་བ་དགག་པ་: title attested in the source but not near pointer [[1225]] (found near line 1216) — possible cursor loss
-- 2.2.2.6.2.1.2.2.2 གཉིས་པ་ཐ་དད་ལ་ལྷན་ཅིག་བྱེ་བྲག་ཏུ་དགག་པ་: title attested in the source but not near pointer [[1231]] (found near line 1227) — possible cursor loss
 - 2.2.2.6.2.1.2.2.2.3 གསུམ་པ་ཐ་དད་ལྷན་ཅིག་ལ་ལྟོས་ན་ཕན་ཚུན་བརྟེ: title attested in the source but not near pointer [[1235]] (found near line 1231) — possible cursor loss
 - 2.2.2.6.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1253]] (found near line 523) — possible cursor loss
-- 2.2.2.7.1.2 རབ་ཏུ་བྱེད་པའི་འབྲེལ་: title attested in the source but not near pointer [[1255]] (found near line 523) — possible cursor loss
 - 2.2.2.7.2.1.1.2 གཉིས་པ་རེ་རེ་བ་དང་འདུས་པ་: title attested in the source but not near pointer [[1276]] (found near line 1270) — possible cursor loss
 - 2.2.2.7.2.1.1.3 གསུམ་པ་མཚན་ཉིད་གཞན་ཡོད་མེད་དུ་དཔྱད་པས་དག: title attested in the source but not near pointer [[1278]] (found near line 1270) — possible cursor loss
 - 2.2.2.7.2.1.1.3.2.1.3 གསུམ་པ་དེ་གཉི་གའི་ལན་དགག་པ་: title attested in the source but not near pointer [[1288]] (found near line 1284) — possible cursor loss
-- 2.2.2.7.2.1.1.3.2.2.2.2.1.2 གཉིས་པ་བྱེ་བྲག་ཏུ་སྐྱེ་བཞིན་པ་སྐྱེ་བ་དགག: title attested in the source but not near pointer [[1345]] (found near line 1336) — possible cursor loss
 - 2.2.2.7.2.1.1.3.2.2.2.2.1.3 གསུམ་པ་རྟེན་འབྱུང་མི་རུང་བ་སྤང་བ་: title attested in the source but not near pointer [[1349]] (found near line 1336) — possible cursor loss
-- 2.2.2.7.2.1.2.1.2 གཉིས་པ་མ་བཤད་པའི་རིགས་པ་: title attested in the source but not near pointer [[1391]] (found near line 709) — possible cursor loss
 - 2.2.2.7.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1477]] (found near line 523) — possible cursor loss
-- 2.2.2.8.2.1.1.2 གཉིས་པ་བྱེད་པོ་མ་ཡིན་པས་ལས་མ་ཡིན་པ་: title attested in the source but not near pointer [[1503]] (found near line 1497) — possible cursor loss
 - 2.2.2.8.2.1.1.3 གསུམ་པ་བྱེད་པོ་གཉི་གར་གྱུར་པས་ལས་གཉི་གར་: title attested in the source but not near pointer [[1509]] (found near line 1497) — possible cursor loss
 - 2.2.2.8.2.1.2 ཕྱོགས་མི་མཐུན་གྱི་བྱ་བྱེད་དགག་པ་: title attested in the source but not near pointer [[1511]] (found near line 1497) — possible cursor loss
-- 2.2.2.8.2.1.2.2 གཉིས་པ་གཉིས་གཉིས་བྱེད་པ་དགག་པ་: title attested in the source but not near pointer [[1533]] (found near line 1511) — possible cursor loss
 - 2.2.2.8.2.2 གཉིས་པ་ཐ་སྙད་ཙམ་དུ་ཕན་ཚུན་ལྟོས་ནས་གྲུབ་པ: title attested in the source but not near pointer [[1597]] (found near line 1495) — possible cursor loss
 - 2.2.2.9.2.1.2.2 གཉིས་པ་རེ་རེའི་སྔར་ཡོད་པ་དགག་པ་: title attested in the source but not near pointer [[1661]] (found near line 1648) — possible cursor loss
 - 2.2.2.9.2.1.2.3 གསུམ་པ་ལྟ་སོགས་ཀྱི་རྒྱུའི་ཉེ་བར་ལེན་པ་པོ: title attested in the source but not near pointer [[1667]] (found near line 1648) — possible cursor loss
 - 2.2.2.9.2.3 གསུམ་པ་འབྲས་བུ་བསྡུ་བ་: title attested in the source but not near pointer [[1671]] (found near line 1641) — possible cursor loss
 - 2.2.2.10.2.1.1.2.2 མི་ཕྲད་པར་ཐལ་བས་དགག་པ་: title attested in the source but not near pointer [[1711]] (found near line 1698) — possible cursor loss
-- 2.2.2.10.2.1.2.1.2 གཉིས་པ་གྲུབ་པ་དང་མ་གྲུབ་པ་ལྟོས་པར་མི་འཐད: title attested in the source but not near pointer [[1723]] (found near line 1717) — possible cursor loss
 - 2.2.2.10.2.1.3 གསུམ་པ་བཀག་པའི་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1731]] (found near line 878) — possible cursor loss
 - 2.2.2.10.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1761]] (found near line 523) — possible cursor loss
 - 2.2.2.11.2.1.2.1 དང་པོ་བསྟན་པ་: title attested in the source but not near pointer [[1774]] (found near line 82) — possible cursor loss
 - 2.2.2.11.2.2 དེ་གཞན་ལ་སྦྱར་བ་: title attested in the source but not near pointer [[1778]] (found near line 1772) — possible cursor loss
-- 2.2.2.11.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1795]] (found near line 523) — possible cursor loss
 - 2.2.2.12.2.3 རིགས་པ་ཆོས་གཞན་ལ་སྦྱར་བ་: title attested in the source but not near pointer [[1824]] (found near line 1799) — possible cursor loss
 - 2.2.2.13.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1908]] (found near line 523) — possible cursor loss
-- 2.2.2.14.2.2 གཉིས་པ་འཐད་པས་བཤད་པ་: title attested in the source but not near pointer [[1928]] (found near line 1924) — possible cursor loss
 - 2.2.2.14.2.2.1.3 གསུམ་པ་རྟགས་བསྒྲུབ་པ་: title attested in the source but not near pointer [[1932]] (found near line 1928) — possible cursor loss
-- 2.2.2.14.2.2.1.3.2 གཉིས་པ་གཞན་ཉིད་ཀྱི་སྤྱི་མ་གྲུབ་པ་: title attested in the source but not near pointer [[1936]] (found near line 1932) — possible cursor loss
-- 2.2.2.14.2.2.1.3.3 གསུམ་པ་དེས་གྲུབ་པའི་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1938]] (found near line 1932) — possible cursor loss
-- 2.2.2.14.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[1910]] (found near line 523) — possible cursor loss
 - 2.2.2.15.2.1.1.1.1.2.3 གསུམ་པ་ཐ་སྙད་དུ་རང་གི་ལུགས་བརྗོད་པ་: title attested in the source but not near pointer [[1964]] (found near line 1958) — possible cursor loss
 - 2.2.2.15.2.1.1.1.2.3 གསུམ་པ་རང་བཞིན་བཀག་པ་ལ་སྐྱོན་སྤང་བ་: title attested in the source but not near pointer [[1993]] (found near line 1989) — possible cursor loss
+- 2.2.2.15.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2012]] (found near line 523) — possible cursor loss
 - 2.2.2.16.2.1.1.2 གཉིས་པ་ལེན་པ་པོའི་གང་ཟག་འཁོར་བ་དགག་པ་: title attested in the source but not near pointer [[2033]] (found near line 2023) — possible cursor loss
 - 2.2.2.16.2.2.2.1.3 གསུམ་པ་ལས་ལ་དུས་གསུམ་དུ་དཔྱད་པས་དགག་པ་: title attested in the source but not near pointer [[2056]] (found near line 878) — possible cursor loss
-- 2.2.2.16.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2014]] (found near line 523) — possible cursor loss
-- 2.2.2.17.1.2.1.1.1.2 ཅུང་ཞིག་དབྱེ་བ་: title attested in the source but not near pointer [[2080]] (found near line 2084) — possible cursor loss
-- 2.2.2.17.1.2.1.2 གཉིས་པ་རྟག་ཆད་ཀྱི་སྐྱོན་སྤང་བ་: title attested in the source but not near pointer [[2094]] (found near line 2080) — possible cursor loss
-- 2.2.2.17.1.2.2 ལན་: title attested in the source but not near pointer [[2073]] (found near line 52) — possible cursor loss
-- 2.2.2.17.2.2.5 དེའི་འཐད་པ་: title attested in the source but not near pointer [[2106]] (found near line 888) — possible cursor loss
-- 2.2.2.17.2.3.2 གཉིས་པ་རང་བཞིན་ཡོད་པ་དགག་པ་: title attested in the source but not near pointer [[2152]] (found near line 2136) — possible cursor loss
-- 2.2.2.17.2.3.2.1.2 གཉིས་པ་འདོད་པ་ལ་གནོད་པ་བརྗོད་པ་: title attested in the source but not near pointer [[2159]] (found near line 1503) — possible cursor loss
-- 2.2.2.17.2.3.2.1.2.1.1 དང་པོ་ལུང་དང་འགལ་བ་: title attested in the source but not near pointer [[2159]] (found near line 779) — possible cursor loss
-- 2.2.2.17.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2073]] (found near line 523) — possible cursor loss
-- 2.2.2.18.2.1.1.2 གཉིས་པ་དེས་བདག་གི་བ་བླང་བྱ་ཕུང་པོ་ཡང་དགག: title attested in the source but not near pointer [[2253]] (found near line 2228) — possible cursor loss
+- 2.2.2.16.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2071]] (found near line 523) — possible cursor loss
+- 2.2.2.17.2.1.2 གཉིས་པ་རྟག་ཆད་ཀྱི་སྐྱོན་སྤང་བ་: title attested in the source but not near pointer [[2094]] (found near line 2080) — possible cursor loss
+- 2.2.2.17.2.2.2.1.2.1.1 དང་པོ་ལུང་དང་འགལ་བ་: title attested in the source but not near pointer [[2159]] (found near line 779) — possible cursor loss
+- 2.2.2.17.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2210]] (found near line 523) — possible cursor loss
 - 2.2.2.18.2.1.2.3 གསུམ་པ་འཛིན་པ་ཟད་པས་གྲོལ་བ་ཐོབ་པའི་ཚུལ་: title attested in the source but not near pointer [[2266]] (found near line 2255) — possible cursor loss
 - 2.2.2.18.2.1.3 གསུམ་པ་བཀག་པ་ལ་ལུང་དང་འགལ་བ་སྤང་བ་: title attested in the source but not near pointer [[2270]] (found near line 1270) — possible cursor loss
-- 2.2.2.18.2.2.1.2 གཉིས་པ་སྒྲོ་བཏགས་ནས་བསྟན་པའི་ཚུལ་: title attested in the source but not near pointer [[2306]] (found near line 2293) — possible cursor loss
-- 2.2.2.18.2.2.1.3 གསུམ་པ་བསྟན་པའི་མཚན་ཉིད་: title attested in the source but not near pointer [[2317]] (found near line 2293) — possible cursor loss
 - 2.2.2.18.2.3 གསུམ་པ་དེ་རྟོགས་པའི་འབྲས་བུ་: title attested in the source but not near pointer [[2337]] (found near line 418) — possible cursor loss
-- 2.2.2.18.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2212]] (found near line 523) — possible cursor loss
-- 2.2.2.19.2.1.1.2 གཉིས་པ་མ་ལྟོས་པ་དགག་པ་: title attested in the source but not near pointer [[2358]] (found near line 2354) — possible cursor loss
-- 2.2.2.19.2.1.1.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2367]] (found near line 523) — possible cursor loss
-- 2.2.2.19.2.2.2 གཉིས་པ་དངོས་པོ་དགག་པ་: title attested in the source but not near pointer [[2391]] (found near line 1997) — possible cursor loss
+- 2.2.2.18.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2350]] (found near line 523) — possible cursor loss
+- 2.2.2.19.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2412]] (found near line 523) — possible cursor loss
 - 2.2.2.20.2.1.1.3 གསུམ་པ་ཕྱི་མ་ལས་འབྲས་བུ་སྐྱེ་བ་དགག་པ་: title attested in the source but not near pointer [[2454]] (found near line 2440) — possible cursor loss
 - 2.2.2.20.2.2.5.2 གཉིས་པ་ཡོད་ཀྱང་སྐྱེད་པར་མི་རུང་བ་: title attested in the source but not near pointer [[2479]] (found near line 2473) — possible cursor loss
-- 2.2.2.20.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2414]] (found near line 523) — possible cursor loss
 - 2.2.2.21.2.1.2 གཉིས་པ་ཟད་མ་ཟད་ལ་དགག་པ་: title attested in the source but not near pointer [[2532]] (found near line 2524) — possible cursor loss
 - 2.2.2.21.2.1.3 གསུམ་པ་རྟེན་མེད་པས་དགག་པ་: title attested in the source but not near pointer [[2534]] (found near line 2524) — possible cursor loss
 - 2.2.2.21.2.1.4 བཞི་པ་སྟོང་མི་སྟོང་ལ་དགག་པ་: title attested in the source but not near pointer [[2536]] (found near line 2524) — possible cursor loss
 - 2.2.2.21.2.1.5 ལྔ་པ་གཅིག་དང་ཐ་དད་དུ་དཔྱད་པས་དགག་པ་: title attested in the source but not near pointer [[2538]] (found near line 2524) — possible cursor loss
 - 2.2.2.21.2.2.2.2.2.2 གཉིས་པ་རྒྱུན་ཉིད་མ་གྲུབ་པས་རྟག་ཆད་ཀྱི་ཉེ: title attested in the source but not near pointer [[2552]] (found near line 2548) — possible cursor loss
 - 2.2.2.22 དེ་བཞིན་གཤེགས་པ་བརྟག་པ་: title attested in the source but not near pointer [[2572]] (found near line 426) — possible cursor loss
-- 2.2.2.22.2.1.1.2 གཉིས་པ་བཏགས་ཡོད་དགག་པ་: title attested in the source but not near pointer [[2585]] (found near line 2581) — possible cursor loss
-- 2.2.2.22.2.1.1.2.1.1 དང་པོ་བསྟན་པ་: title attested in the source but not near pointer [[2587]] (found near line 82) — possible cursor loss
-- 2.2.2.22.2.1.1.2.1.3 གསུམ་པ་བསྡུ་བ་: title attested in the source but not near pointer [[2593]] (found near line 161) — possible cursor loss
-- 2.2.2.22.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2595]] (found near line 523) — possible cursor loss
-- 2.2.2.22.3.3 གསུམ་པ་ཉེ་བར་མ་བླངས་པར་བླང་བྱ་མི་རུང་བ་: title attested in the source but not near pointer [[2599]] (found near line 2595) — possible cursor loss
-- 2.2.2.22.3.4 བཞི་པ་བླང་བྱ་མེད་པའི་ལེན་པོ་མེད་པ་: title attested in the source but not near pointer [[2601]] (found near line 2595) — possible cursor loss
-- 2.2.2.23.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2690]] (found near line 523) — possible cursor loss
-- 2.2.2.23.3.1.2 གཉིས་པ་དེས་འབྲས་བུ་ཁེགས་པ་: title attested in the source but not near pointer [[2700]] (found near line 2692) — possible cursor loss
-- 2.2.2.23.3.1.2.1.1.1.2 གཉིས་པ་བཟུང་བ་ལྟར་མི་གནས་པས་ཕྱིན་ལོག་ཡིན: title attested in the source but not near pointer [[2713]] (found near line 2702) — possible cursor loss
-- 2.2.2.23.3.1.2.1.1.2 གཉིས་པ་ཡུལ་ཡོད་མེད་ལ་མཚུངས་པ་: title attested in the source but not near pointer [[2715]] (found near line 2702) — possible cursor loss
-- 2.2.2.23.3.1.2.1.1.3 གསུམ་པ་འཛིན་པ་ཙམ་མ་གྲུབ་པ་: title attested in the source but not near pointer [[2717]] (found near line 2702) — possible cursor loss
-- 2.2.2.23.3.1.2.1.2 གཉིས་པ་དེ་དག་ཏུ་འཛིན་པ་པོའི་གང་ཟག་དགག་པ་: title attested in the source but not near pointer [[2732]] (found near line 2702) — possible cursor loss
-- 2.2.2.24.2.1.3.1 དང་པོ་དགེ་འདུན་མེད་པར་ཐལ་བ་: title attested in the source but not near pointer [[2812]] (found near line 2777) — possible cursor loss
-- 2.2.2.24.2.1.3.2 ཆོས་མེད་པར་ཐལ་བ་: title attested in the source but not near pointer [[2777]] (found near line 2861) — possible cursor loss
-- 2.2.2.24.2.1.3.3 སངས་རྒྱས་མེད་པར་ཐལ་བ་: title attested in the source but not near pointer [[2777]] (found near line 2863) — possible cursor loss
-- 2.2.2.24.2.1.4 ལས་འབྲས་མེད་པར་ཐལ་བ་: title attested in the source but not near pointer [[2771]] (found near line 2871) — possible cursor loss
-- 2.2.2.24.2.1.5 འཇིག་རྟེན་པའི་ཐ་སྙད་མེད་པར་ཐལ་བ་: title attested in the source but not near pointer [[2771]] (found near line 2873) — possible cursor loss
-- 2.2.2.24.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2816]] (found near line 523) — possible cursor loss
-- 2.2.2.24.3.2 གཉིས་པ་དབུ་མ་པའི་ཕྱོགས་ལ་དེའི་སྐྱོན་སྤང་: title attested in the source but not near pointer [[2879]] (found near line 2875) — possible cursor loss
-- 2.2.2.24.3.2.1.2 གཉིས་པ་དེ་མ་ཤེས་པའི་ཉེས་པ་: title attested in the source but not near pointer [[2883]] (found near line 2879) — possible cursor loss
-- 2.2.2.24.3.2.1.2.2.2 དེ་སྤོང་བ་: title attested in the source but not near pointer [[2885]] (found near line 1901) — possible cursor loss
-- 2.2.2.24.3.2.1.2.3 ལོག་པར་བཟུང་བས་འཁོར་བ་དང་ངན་སོང་དུ་ཕུང་བ: title attested in the source but not near pointer [[2883]] (found near line 2889) — possible cursor loss
-- 2.2.2.24.3.2.2.3 གསུམ་པ་དེས་ན་དེ་ལ་སྐྱོན་བརྗོད་པར་མི་རིགས: title attested in the source but not near pointer [[2938]] (found near line 2925) — possible cursor loss
-- 2.2.2.25.1.2.2.2 གཉིས་པ་དབུ་མ་པ་ལ་མེད་པ་: title attested in the source but not near pointer [[3018]] (found near line 3007) — possible cursor loss
-- 2.2.2.25.1.2.2.2.2 གཉིས་པ་དེ་ཉིད་བསྒྲུབ་པ་: title attested in the source but not near pointer [[3038]] (found near line 3018) — possible cursor loss
-- 2.2.2.25.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[3068]] (found near line 523) — possible cursor loss
+- 2.2.2.22.2.1.1.2.2.1 དང་པོ་བསྟན་པ་: title attested in the source but not near pointer [[2587]] (found near line 82) — possible cursor loss
+- 2.2.2.22.2.1.1.2.2.3 གསུམ་པ་བསྡུ་བ་: title attested in the source but not near pointer [[2593]] (found near line 161) — possible cursor loss
+- 2.2.2.22.2.1.1.2.3 གསུམ་པ་ཉེ་བར་ལེན་པ་མེད་པས་བརྟེན་ནས་བཏགས་: title attested in the source but not near pointer [[2595]] (found near line 2585) — possible cursor loss
+- 2.2.2.22.2.1.1.2.3.3 གསུམ་པ་ཉེ་བར་མ་བླངས་པར་བླང་བྱ་མི་རུང་བ་: title attested in the source but not near pointer [[2599]] (found near line 2595) — possible cursor loss
+- 2.2.2.22.2.1.1.2.3.4 བཞི་པ་བླང་བྱ་མེད་པའི་ལེན་པོ་མེད་པ་: title attested in the source but not near pointer [[2601]] (found near line 2595) — possible cursor loss
+- 2.2.2.22.2.1.2 གཉིས་པ་ཉེ་བར་བླང་བྱ་དེའི་ཕུང་པོ་མ་གྲུབ་པ: title attested in the source but not near pointer [[2603]] (found near line 2581) — possible cursor loss
+- 2.2.2.22.2.1.3 གསུམ་པ་དེ་གཉིས་ཀྱི་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2605]] (found near line 1164) — possible cursor loss
+- 2.2.2.22.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2657]] (found near line 523) — possible cursor loss
+- 2.2.2.23.2.1.1.3 གསུམ་པ་རྒྱུ་མེད་པའི་རྟགས་: title attested in the source but not near pointer [[2690]] (found near line 2668) — possible cursor loss
+- 2.2.2.23.2.1.1.4 བཞི་པ་དམིགས་པ་མེད་པའི་རྟགས་ཀྱིས་དགག་པ་: title attested in the source but not near pointer [[2692]] (found near line 2668) — possible cursor loss
+- 2.2.2.23.2.1.2.1.2 གཉིས་པ་དེས་འབྲས་བུ་ཁེགས་པ་: title attested in the source but not near pointer [[2700]] (found near line 2692) — possible cursor loss
+- 2.2.2.23.2.1.2.2.2 གཉིས་པ་དེ་བཀག་པའི་འབྲས་བུ་: title attested in the source but not near pointer [[2744]] (found near line 2228) — possible cursor loss
+- 2.2.2.23.2.2 གཉིས་པ་དེའི་སྒྲུབ་བྱེད་སྤོང་བའི་ཐབས་ཚོལ་: title attested in the source but not near pointer [[2746]] (found near line 2668) — possible cursor loss
+- 2.2.2.23.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[2767]] (found near line 523) — possible cursor loss
+- 2.2.2.24.2.2.2.2.3 གསུམ་པ་དེས་ན་དེ་ལ་སྐྱོན་བརྗོད་པར་མི་རིགས: title attested in the source but not near pointer [[2938]] (found near line 2925) — possible cursor loss
+- 2.2.2.25.2.2.2.2.1.2 གཉིས་པ་དེ་གཉི་གར་འདོད་པ་དགག་པ་: title attested in the source but not near pointer [[3052]] (found near line 3038) — possible cursor loss
+- 2.2.2.25.2.2.2.2.2 གཉིས་པ་དེ་ཐུགས་སུ་ཆུད་པ་པོའི་སངས་རྒྱས་མཐ: title attested in the source but not near pointer [[3060]] (found near line 3038) — possible cursor loss
+- 2.2.2.25.2.2.2.3 གསུམ་པ་ཆོས་བསྟན་པ་དོན་མེད་པར་ཐལ་བ་སྤང་བ་: title attested in the source but not near pointer [[3068]] (found near line 3018) — possible cursor loss
+- 2.2.2.25.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[3089]] (found near line 523) — possible cursor loss
 - 2.2.2.26 སྲིད་པའི་ཡན་ལག་བཅུ་གཉིས་བརྟག་པ་: title attested in the source but not near pointer [[3091]] (found near line 3239) — possible cursor loss
-- 2.2.2.26.1.2.1.1.2 གཉིས་པ་ནང་བཅུད་ཀྱི་རྟེན་འབྲེལ་: title attested in the source but not near pointer [[3119]] (found near line 3105) — possible cursor loss
-- 2.2.2.26.1.2.2.1.2.1.1 དང་པོ་སོ་སོའི་ངོ་བོ་: title attested in the source but not near pointer [[3156]] (found near line 313) — possible cursor loss
-- 2.2.2.26.1.2.2.1.2.1.1.2.1 དང་པོ་ཡན་ལག་གི་དབྱེ་བ་: title attested in the source but not near pointer [[3195]] (found near line 3189) — possible cursor loss
-- 2.2.2.26.1.2.2.1.2.1.1.2.2 གཉིས་པ་ཡན་ལག་ཏུ་འགྱུར་བའི་ཚུལ་: title attested in the source but not near pointer [[3206]] (found near line 3189) — possible cursor loss
-- 2.2.2.26.1.2.2.1.2.1.3 གསུམ་པ་སེམས་པ་མེད་པ་: title attested in the source but not near pointer [[3208]] (found near line 3125) — possible cursor loss
-- 2.2.2.26.1.2.2.1.2.1.3.1.3 གསུམ་པ་རྩོད་སྤོང་དུ་བསྟན་པ་: title attested in the source but not near pointer [[3224]] (found near line 3220) — possible cursor loss
-- 2.2.2.26.2 གཞུང་བཤད་པ་: title attested in the source but not near pointer [[3091]] (found near line 523) — possible cursor loss
-- 2.2.2.26.3 དོན་བསྡུ་བ་: title attested in the source but not near pointer [[3091]] (found near line 523) — possible cursor loss
-- 2.2.2.27.2.2 གཉིས་པ་རྟེན་འབྲེལ་རྟོགས་པའི་གང་ཟག་དེ་ལ་མ: title attested in the source but not near pointer [[3247]] (found near line 3243) — possible cursor loss
-- 2.2.2.27.3.1.2.3 གསུམ་པ་གཉི་ག་མ་ཡིན་པ་དགག་པ་: title attested in the source but not near pointer [[3285]] (found near line 3263) — possible cursor loss
+- 2.2.2.26.2 གཉིས་པ་གཞུང་བཤད་པ་: title attested in the source but not near pointer [[3103]] (found near line 523) — possible cursor loss
+- 2.2.2.26.2.2.1.2.1.4 བཞི་པ་གྲངས་དང་གོ་རིམ་ངེས་པའི་ཚུལ་: title attested in the source but not near pointer [[3142]] (found near line 3135) — possible cursor loss
+- 2.2.2.26.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[3239]] (found near line 523) — possible cursor loss
+- 2.2.2.27.2.2.1.2.2.3 གསུམ་པ་གཉི་ག་མ་ཡིན་པ་དགག་པ་: title attested in the source but not near pointer [[3285]] (found near line 3263) — possible cursor loss
+- 2.2.2.27.2.2.2 གཉིས་པ་ཡང་དག་པར་བླང་བྱ་ལེན་པོ་ལ་སོགས་པ་ག: title attested in the source but not near pointer [[3287]] (found near line 3247) — possible cursor loss
+- 2.2.2.27.3 གསུམ་པ་དོན་བསྡུ་བ་: title attested in the source but not near pointer [[3289]] (found near line 523) — possible cursor loss
 - 2.3 ཡོངས་སུ་རྫོགས་པ་མཇུག་གི་དོན་: title attested in the source but not near pointer [[3300]] (found near line 265) — possible cursor loss
-- 2.2.2.14.3 points to [[1910]], which is BEFORE 2.2.2.14.2.3's [[1940]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.15.3 points to [[1942]], which is BEFORE 2.2.2.15.2.3's [[2005]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.16.3 points to [[2014]], which is BEFORE 2.2.2.16.2.3's [[2060]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.17.1.2.1.2.2.3 points to [[2096]], which is BEFORE 2.2.2.17.1.2.1.2.2.2's [[2098]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.17.1.2.2 points to [[2073]], which is BEFORE 2.2.2.17.1.2.1.2.2.3's [[2096]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.17.2.2.5 points to [[2106]], which is BEFORE 2.2.2.17.2.2.4's [[2112]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.17.2.3.2.1.2.2 points to [[2159]], which is BEFORE 2.2.2.17.2.3.2.1.2.1.2's [[2161]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.17.3 points to [[2073]], which is BEFORE 2.2.2.17.2.3.3's [[2184]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.18.3 points to [[2212]], which is BEFORE 2.2.2.18.2.3's [[2337]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.19.3 points to [[2352]], which is BEFORE 2.2.2.19.2.2.2's [[2391]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.20.3 points to [[2414]], which is BEFORE 2.2.2.20.2.3's [[2513]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.22.2.1.1.2.2 points to [[2585]], which is BEFORE 2.2.2.22.2.1.1.2.1.3's [[2593]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.22.2.1.2 points to [[2581]], which is BEFORE 2.2.2.22.2.1.1.2.3's [[2585]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.23.2.1.1.3 points to [[2668]], which is BEFORE 2.2.2.23.2.1.1.2's [[2677]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.23.2.2 points to [[2668]], which is BEFORE 2.2.2.23.2.1.2.2's [[2688]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.23.3.1.2.2 points to [[2700]], which is BEFORE 2.2.2.23.3.1.2.1.2.2.2's [[2736]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.23.3.2 points to [[2690]], which is BEFORE 2.2.2.23.3.1.2.2's [[2700]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.24.2.1.3.2 points to [[2777]], which is BEFORE 2.2.2.24.2.1.3.1's [[2812]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.24.2.1.4 points to [[2771]], which is BEFORE 2.2.2.24.2.1.3.3's [[2777]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.24.3.2.1.2.2.2 points to [[2885]], which is BEFORE 2.2.2.24.3.2.1.2.2.1.2's [[2889]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.24.3.2.1.2.3 points to [[2883]], which is BEFORE 2.2.2.24.3.2.1.2.2.2's [[2885]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.25.1.2.2.2.2.2 points to [[3038]], which is BEFORE 2.2.2.25.1.2.2.2.2.1.3.2.2's [[3060]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.25.1.2.2.2.3 points to [[3018]], which is BEFORE 2.2.2.25.1.2.2.2.2.3.2's [[3064]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.26.1.2.1.2 points to [[3103]], which is BEFORE 2.2.2.26.1.2.1.1.2's [[3119]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.26.1.2.2.1.2.1.2 points to [[3135]], which is BEFORE 2.2.2.26.1.2.2.1.2.1.1.2.2's [[3206]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.26.1.2.2.1.2.1.4 points to [[3135]], which is BEFORE 2.2.2.26.1.2.2.1.2.1.3.3's [[3235]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.26.2 points to [[3091]], which is BEFORE 2.2.2.26.1.2.2.3's [[3239]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.27.2.2.2 points to [[3247]], which is BEFORE 2.2.2.27.2.2.1.2.2's [[3257]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- 2.2.2.27.3.2 points to [[3263]], which is BEFORE 2.2.2.27.3.1.2.3's [[3285]] — tree runs backwards at this point (document order requires non-decreasing pointers; ties are fine, a decrease is not)
-- pointer [[20]] is shared by 3 nodes (1, 1.1, 1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[43]] is shared by 3 nodes (1.1.3, 1.1.3.1, 1.1.3.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[20]] is shared by 4 nodes (1, 1.1, 1.1.1, 1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[31]] is shared by 3 nodes (1.1.2.2, 1.1.2.2.1, 1.1.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[43]] is shared by 6 nodes (1.1.3, 1.1.3.1, 1.1.3.1.1, 1.1.3.1.2, 1.1.3.1.3, 1.1.3.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[60]] is shared by 3 nodes (1.1.3.2.1, 1.1.3.2.2, 1.1.3.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[226]] is shared by 3 nodes (1.1.3.3.3, 1.1.3.3.3.1, 1.1.3.3.3.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[249]] is shared by 3 nodes (1.2.2, 1.2.2.1, 1.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[267]] is shared by 4 nodes (2.1, 2.1.1, 2.1.1.1, 2.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[282]] is shared by 3 nodes (2.1.1.2, 2.1.1.2.1, 2.1.1.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[288]] is shared by 3 nodes (2.1.1.3.2, 2.1.1.3.2.1, 2.1.1.3.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[290]] is shared by 4 nodes (2.1.1.3.2.3, 2.1.1.3.2.3.1, 2.1.1.3.2.3.1.1, 2.1.1.3.2.3.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[313]] is shared by 4 nodes (2.1.1.3.2.3.1.2, 2.1.1.3.2.3.1.2.1, 2.1.1.3.2.3.1.2.2, 2.1.1.3.2.3.1.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[430]] is shared by 3 nodes (2.2.1.1.1.2, 2.2.1.1.1.3, 2.2.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[432]] is shared by 3 nodes (2.2.1.2, 2.2.1.2.1, 2.2.1.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[494]] is shared by 3 nodes (2.2.1.2.3, 2.2.1.2.3.1, 2.2.1.2.3.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[523]] is shared by 4 nodes (2.2.2, 2.2.2.1, 2.2.2.1.1, 2.2.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[529]] is shared by 3 nodes (2.2.2.1.2, 2.2.2.1.2.1, 2.2.2.1.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[565]] is shared by 4 nodes (2.2.2.1.2.1.2, 2.2.2.1.2.1.2.1, 2.2.2.1.2.1.2.1.1, 2.2.2.1.2.1.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[565]] is shared by 5 nodes (2.2.2.1.2.1.2, 2.2.2.1.2.1.2.1, 2.2.2.1.2.1.2.1.1, 2.2.2.1.2.1.2.1.1.1, 2.2.2.1.2.1.2.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[623]] is shared by 3 nodes (2.2.2.1.2.1.2.2.1.2, 2.2.2.1.2.1.2.2.1.2.1, 2.2.2.1.2.1.2.2.1.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[709]] is shared by 3 nodes (2.2.2.1.2.1.2.3, 2.2.2.1.2.1.2.3.1, 2.2.2.1.2.1.2.3.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[733]] is shared by 3 nodes (2.2.2.1.2.1.2.4.1, 2.2.2.1.2.1.2.4.2, 2.2.2.1.2.1.2.4.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[779]] is shared by 3 nodes (2.2.2.1.2.1.3, 2.2.2.1.2.1.3.1, 2.2.2.1.2.1.3.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[808]] is shared by 3 nodes (2.2.2.1.2.2, 2.2.2.1.2.2.1, 2.2.2.1.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[876]] is shared by 4 nodes (2.2.2.2, 2.2.2.2.1, 2.2.2.2.1.1, 2.2.2.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[878]] is shared by 4 nodes (2.2.2.2.2, 2.2.2.2.2.1, 2.2.2.2.2.1.1, 2.2.2.2.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[914]] is shared by 3 nodes (2.2.2.2.2.1.3, 2.2.2.2.2.1.3.1, 2.2.2.2.2.1.3.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[878]] is shared by 5 nodes (2.2.2.2.2, 2.2.2.2.2.1, 2.2.2.2.2.1.1, 2.2.2.2.2.1.1.1, 2.2.2.2.2.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[904]] is shared by 4 nodes (2.2.2.2.2.1.2.3, 2.2.2.2.2.1.2.3.1, 2.2.2.2.2.1.2.3.2, 2.2.2.2.2.1.2.3.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[914]] is shared by 4 nodes (2.2.2.2.2.1.3, 2.2.2.2.2.1.3.1, 2.2.2.2.2.1.3.1.1, 2.2.2.2.2.1.3.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[998]] is shared by 3 nodes (2.2.2.3, 2.2.2.3.1, 2.2.2.3.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1023]] is shared by 5 nodes (2.2.2.3.2.2, 2.2.2.3.2.2.1, 2.2.2.3.2.2.1.1, 2.2.2.3.2.2.1.1.1, 2.2.2.3.2.2.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1023]] is shared by 6 nodes (2.2.2.3.2.2, 2.2.2.3.2.2.1, 2.2.2.3.2.2.1.1, 2.2.2.3.2.2.1.1.1, 2.2.2.3.2.2.1.1.1.1, 2.2.2.3.2.2.1.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1045]] is shared by 4 nodes (2.2.2.3.2.2.1.2, 2.2.2.3.2.2.1.2.1, 2.2.2.3.2.2.1.2.2, 2.2.2.3.2.2.1.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1098]] is shared by 3 nodes (2.2.2.4, 2.2.2.4.1, 2.2.2.4.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1109]] is shared by 3 nodes (2.2.2.4.2.1, 2.2.2.4.2.1.1, 2.2.2.4.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1117]] is shared by 4 nodes (2.2.2.4.2.1.2, 2.2.2.4.2.1.2.1, 2.2.2.4.2.1.2.2, 2.2.2.4.2.1.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1145]] is shared by 3 nodes (2.2.2.5, 2.2.2.5.1, 2.2.2.5.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1154]] is shared by 5 nodes (2.2.2.5.2, 2.2.2.5.2.1, 2.2.2.5.2.1.1, 2.2.2.5.2.1.1.1, 2.2.2.5.2.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1154]] is shared by 6 nodes (2.2.2.5.2, 2.2.2.5.2.1, 2.2.2.5.2.1.1, 2.2.2.5.2.1.1.1, 2.2.2.5.2.1.1.1.1, 2.2.2.5.2.1.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1207]] is shared by 3 nodes (2.2.2.6, 2.2.2.6.1, 2.2.2.6.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1216]] is shared by 3 nodes (2.2.2.6.2, 2.2.2.6.2.1, 2.2.2.6.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1255]] is shared by 4 nodes (2.2.2.7, 2.2.2.7.1, 2.2.2.7.1.1, 2.2.2.7.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1216]] is shared by 4 nodes (2.2.2.6.2, 2.2.2.6.2.1, 2.2.2.6.2.1.1, 2.2.2.6.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1227]] is shared by 3 nodes (2.2.2.6.2.1.2.2, 2.2.2.6.2.1.2.2.1, 2.2.2.6.2.1.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1255]] is shared by 3 nodes (2.2.2.7, 2.2.2.7.1, 2.2.2.7.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1270]] is shared by 3 nodes (2.2.2.7.2, 2.2.2.7.2.1, 2.2.2.7.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1336]] is shared by 3 nodes (2.2.2.7.2.1.1.3.2.2.2.2, 2.2.2.7.2.1.1.3.2.2.2.2.1, 2.2.2.7.2.1.1.3.2.2.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1374]] is shared by 3 nodes (2.2.2.7.2.1.2, 2.2.2.7.2.1.2.1, 2.2.2.7.2.1.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1336]] is shared by 4 nodes (2.2.2.7.2.1.1.3.2.2.2.2, 2.2.2.7.2.1.1.3.2.2.2.2.1, 2.2.2.7.2.1.1.3.2.2.2.2.1.1, 2.2.2.7.2.1.1.3.2.2.2.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1374]] is shared by 4 nodes (2.2.2.7.2.1.2, 2.2.2.7.2.1.2.1, 2.2.2.7.2.1.2.1.1, 2.2.2.7.2.1.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1450]] is shared by 3 nodes (2.2.2.7.2.1.2.3, 2.2.2.7.2.1.2.3.1, 2.2.2.7.2.1.2.3.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1493]] is shared by 4 nodes (2.2.2.8, 2.2.2.8.1, 2.2.2.8.1.1, 2.2.2.8.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1503]] is shared by 4 nodes (2.2.2.8.2.1.1.2, 2.2.2.8.2.1.1.2.1, 2.2.2.8.2.1.1.2.2, 2.2.2.8.2.1.1.2.2.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1497]] is shared by 3 nodes (2.2.2.8.2.1.1, 2.2.2.8.2.1.1.1, 2.2.2.8.2.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1503]] is shared by 3 nodes (2.2.2.8.2.1.1.2.1, 2.2.2.8.2.1.1.2.2, 2.2.2.8.2.1.1.2.2.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1511]] is shared by 3 nodes (2.2.2.8.2.1.2, 2.2.2.8.2.1.2.1, 2.2.2.8.2.1.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1632]] is shared by 3 nodes (2.2.2.9, 2.2.2.9.1, 2.2.2.9.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1641]] is shared by 3 nodes (2.2.2.9.2, 2.2.2.9.2.1, 2.2.2.9.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1648]] is shared by 3 nodes (2.2.2.9.2.1.2, 2.2.2.9.2.1.2.1, 2.2.2.9.2.1.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1682]] is shared by 3 nodes (2.2.2.10, 2.2.2.10.1, 2.2.2.10.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1696]] is shared by 4 nodes (2.2.2.10.2, 2.2.2.10.2.1, 2.2.2.10.2.1.1, 2.2.2.10.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1698]] is shared by 3 nodes (2.2.2.10.2.1.1.2, 2.2.2.10.2.1.1.2.1, 2.2.2.10.2.1.1.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1717]] is shared by 3 nodes (2.2.2.10.2.1.2, 2.2.2.10.2.1.2.1, 2.2.2.10.2.1.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1717]] is shared by 4 nodes (2.2.2.10.2.1.2, 2.2.2.10.2.1.2.1, 2.2.2.10.2.1.2.1.1, 2.2.2.10.2.1.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1763]] is shared by 3 nodes (2.2.2.11, 2.2.2.11.1, 2.2.2.11.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1772]] is shared by 3 nodes (2.2.2.11.2, 2.2.2.11.2.1, 2.2.2.11.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1776]] is shared by 5 nodes (2.2.2.11.2.1.2.2, 2.2.2.11.2.1.2.2.1, 2.2.2.11.2.1.2.2.1.1, 2.2.2.11.2.1.2.2.1.2, 2.2.2.11.2.1.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1778]] is shared by 3 nodes (2.2.2.11.2.1.2.3, 2.2.2.11.2.2, 2.2.2.11.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1797]] is shared by 4 nodes (2.2.2.12, 2.2.2.12.1, 2.2.2.12.1.1, 2.2.2.12.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1799]] is shared by 8 nodes (2.2.2.12.2, 2.2.2.12.2.1, 2.2.2.12.2.2, 2.2.2.12.2.2.1, 2.2.2.12.2.2.2, 2.2.2.12.2.2.2.1, 2.2.2.12.2.2.2.1.1, 2.2.2.12.2.2.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1809]] is shared by 3 nodes (2.2.2.12.2.2.2.1.2.2.2, 2.2.2.12.2.2.2.1.3, 2.2.2.12.2.2.2.1.3.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1842]] is shared by 3 nodes (2.2.2.13, 2.2.2.13.1, 2.2.2.13.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1910]] is shared by 4 nodes (2.2.2.14, 2.2.2.14.1, 2.2.2.14.1.1, 2.2.2.14.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1928]] is shared by 3 nodes (2.2.2.14.2.2, 2.2.2.14.2.2.1, 2.2.2.14.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[1942]] is shared by 4 nodes (2.2.2.15, 2.2.2.15.1, 2.2.2.15.1.1, 2.2.2.15.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1910]] is shared by 3 nodes (2.2.2.14, 2.2.2.14.1, 2.2.2.14.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1924]] is shared by 3 nodes (2.2.2.14.2, 2.2.2.14.2.1, 2.2.2.14.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1932]] is shared by 4 nodes (2.2.2.14.2.2.1.3, 2.2.2.14.2.2.1.3.1, 2.2.2.14.2.2.1.3.2, 2.2.2.14.2.2.1.3.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[1942]] is shared by 3 nodes (2.2.2.15, 2.2.2.15.1, 2.2.2.15.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[1956]] is shared by 6 nodes (2.2.2.15.2, 2.2.2.15.2.1, 2.2.2.15.2.1.1, 2.2.2.15.2.1.1.1, 2.2.2.15.2.1.1.1.1, 2.2.2.15.2.1.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2014]] is shared by 4 nodes (2.2.2.16, 2.2.2.16.1, 2.2.2.16.1.1, 2.2.2.16.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2014]] is shared by 3 nodes (2.2.2.16, 2.2.2.16.1, 2.2.2.16.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2023]] is shared by 3 nodes (2.2.2.16.2.1, 2.2.2.16.2.1.1, 2.2.2.16.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2031]] is shared by 3 nodes (2.2.2.16.2.1.1.1.2, 2.2.2.16.2.1.1.1.2.1, 2.2.2.16.2.1.1.1.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2052]] is shared by 3 nodes (2.2.2.16.2.2.2, 2.2.2.16.2.2.2.1, 2.2.2.16.2.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2073]] is shared by 6 nodes (2.2.2.17, 2.2.2.17.1, 2.2.2.17.1.1, 2.2.2.17.1.2, 2.2.2.17.1.2.2, 2.2.2.17.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2080]] is shared by 6 nodes (2.2.2.17.1.2.1, 2.2.2.17.1.2.1.1, 2.2.2.17.1.2.1.1.1, 2.2.2.17.1.2.1.1.1.1, 2.2.2.17.1.2.1.1.1.2, 2.2.2.17.1.2.1.1.1.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2096]] is shared by 5 nodes (2.2.2.17.1.2.1.2.2, 2.2.2.17.1.2.1.2.2.1, 2.2.2.17.1.2.1.2.2.1.1, 2.2.2.17.1.2.1.2.2.1.2, 2.2.2.17.1.2.1.2.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2106]] is shared by 4 nodes (2.2.2.17.2.2, 2.2.2.17.2.2.1, 2.2.2.17.2.2.2, 2.2.2.17.2.2.5) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2152]] is shared by 3 nodes (2.2.2.17.2.3.2, 2.2.2.17.2.3.2.1, 2.2.2.17.2.3.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2159]] is shared by 4 nodes (2.2.2.17.2.3.2.1.2, 2.2.2.17.2.3.2.1.2.1, 2.2.2.17.2.3.2.1.2.1.1, 2.2.2.17.2.3.2.1.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2212]] is shared by 4 nodes (2.2.2.18, 2.2.2.18.1, 2.2.2.18.1.1, 2.2.2.18.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2228]] is shared by 3 nodes (2.2.2.18.2.1, 2.2.2.18.2.1.1, 2.2.2.18.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2293]] is shared by 3 nodes (2.2.2.18.2.2, 2.2.2.18.2.2.1, 2.2.2.18.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2352]] is shared by 5 nodes (2.2.2.19, 2.2.2.19.1, 2.2.2.19.1.1, 2.2.2.19.1.2, 2.2.2.19.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2354]] is shared by 4 nodes (2.2.2.19.2, 2.2.2.19.2.1, 2.2.2.19.2.1.1, 2.2.2.19.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2414]] is shared by 4 nodes (2.2.2.20, 2.2.2.20.1, 2.2.2.20.1.1, 2.2.2.20.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2073]] is shared by 4 nodes (2.2.2.17, 2.2.2.17.1, 2.2.2.17.1.1, 2.2.2.17.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2080]] is shared by 5 nodes (2.2.2.17.2, 2.2.2.17.2.1, 2.2.2.17.2.1.1, 2.2.2.17.2.1.1.1, 2.2.2.17.2.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2096]] is shared by 3 nodes (2.2.2.17.2.1.2.2, 2.2.2.17.2.1.2.2.1, 2.2.2.17.2.1.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2136]] is shared by 3 nodes (2.2.2.17.2.2, 2.2.2.17.2.2.1, 2.2.2.17.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2152]] is shared by 3 nodes (2.2.2.17.2.2.2.1, 2.2.2.17.2.2.2.1.1, 2.2.2.17.2.2.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2212]] is shared by 3 nodes (2.2.2.18, 2.2.2.18.1, 2.2.2.18.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2228]] is shared by 4 nodes (2.2.2.18.2.1, 2.2.2.18.2.1.1, 2.2.2.18.2.1.1.1, 2.2.2.18.2.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2293]] is shared by 5 nodes (2.2.2.18.2.2, 2.2.2.18.2.2.1, 2.2.2.18.2.2.1.1, 2.2.2.18.2.2.1.2, 2.2.2.18.2.2.1.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2352]] is shared by 4 nodes (2.2.2.19, 2.2.2.19.1, 2.2.2.19.1.1, 2.2.2.19.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2354]] is shared by 6 nodes (2.2.2.19.2, 2.2.2.19.2.1, 2.2.2.19.2.1.1, 2.2.2.19.2.1.1.1, 2.2.2.19.2.1.1.2, 2.2.2.19.2.1.1.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2387]] is shared by 3 nodes (2.2.2.19.2.2, 2.2.2.19.2.2.1, 2.2.2.19.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2414]] is shared by 3 nodes (2.2.2.20, 2.2.2.20.1, 2.2.2.20.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2440]] is shared by 3 nodes (2.2.2.20.2.1, 2.2.2.20.2.1.1, 2.2.2.20.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2473]] is shared by 3 nodes (2.2.2.20.2.2.5, 2.2.2.20.2.2.5.1, 2.2.2.20.2.2.5.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2515]] is shared by 3 nodes (2.2.2.21, 2.2.2.21.1, 2.2.2.21.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2524]] is shared by 4 nodes (2.2.2.21.2, 2.2.2.21.2.1, 2.2.2.21.2.1.1, 2.2.2.21.2.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2548]] is shared by 3 nodes (2.2.2.21.2.2.2.2.2, 2.2.2.21.2.2.2.2.2.1, 2.2.2.21.2.2.2.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2572]] is shared by 3 nodes (2.2.2.22, 2.2.2.22.1, 2.2.2.22.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2581]] is shared by 8 nodes (2.2.2.22.2, 2.2.2.22.2.1, 2.2.2.22.2.1.1, 2.2.2.22.2.1.1.1, 2.2.2.22.2.1.2, 2.2.2.22.2.1.3, 2.2.2.22.2.2, 2.2.2.22.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2585]] is shared by 4 nodes (2.2.2.22.2.1.1.2, 2.2.2.22.2.1.1.2.1, 2.2.2.22.2.1.1.2.2, 2.2.2.22.2.1.1.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2595]] is shared by 3 nodes (2.2.2.22.3, 2.2.2.22.3.1, 2.2.2.22.3.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2581]] is shared by 5 nodes (2.2.2.22.2, 2.2.2.22.2.1, 2.2.2.22.2.1.1, 2.2.2.22.2.1.1.1, 2.2.2.22.2.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2659]] is shared by 3 nodes (2.2.2.23, 2.2.2.23.1, 2.2.2.23.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2668]] is shared by 7 nodes (2.2.2.23.2, 2.2.2.23.2.1, 2.2.2.23.2.1.1, 2.2.2.23.2.1.1.1, 2.2.2.23.2.1.1.3, 2.2.2.23.2.1.1.4, 2.2.2.23.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2702]] is shared by 4 nodes (2.2.2.23.3.1.2.1, 2.2.2.23.3.1.2.1.1, 2.2.2.23.3.1.2.1.1.1, 2.2.2.23.3.1.2.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2668]] is shared by 5 nodes (2.2.2.23.2, 2.2.2.23.2.1, 2.2.2.23.2.1.1, 2.2.2.23.2.1.1.1, 2.2.2.23.2.1.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2692]] is shared by 3 nodes (2.2.2.23.2.1.1.4, 2.2.2.23.2.1.2, 2.2.2.23.2.1.2.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2702]] is shared by 8 nodes (2.2.2.23.2.1.2.2.1, 2.2.2.23.2.1.2.2.1.1, 2.2.2.23.2.1.2.2.1.1.1, 2.2.2.23.2.1.2.2.1.1.1.1, 2.2.2.23.2.1.2.2.1.1.1.2, 2.2.2.23.2.1.2.2.1.1.2, 2.2.2.23.2.1.2.2.1.1.3, 2.2.2.23.2.1.2.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2769]] is shared by 4 nodes (2.2.2.24, 2.2.2.24.1, 2.2.2.24.1.1, 2.2.2.24.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2771]] is shared by 6 nodes (2.2.2.24.2, 2.2.2.24.2.1, 2.2.2.24.2.1.1, 2.2.2.24.2.1.4, 2.2.2.24.2.1.5, 2.2.2.24.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2777]] is shared by 3 nodes (2.2.2.24.2.1.3, 2.2.2.24.2.1.3.2, 2.2.2.24.2.1.3.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2879]] is shared by 3 nodes (2.2.2.24.3.2, 2.2.2.24.3.2.1, 2.2.2.24.3.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2883]] is shared by 3 nodes (2.2.2.24.3.2.1.2, 2.2.2.24.3.2.1.2.1, 2.2.2.24.3.2.1.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[2889]] is shared by 3 nodes (2.2.2.24.3.2.1.2.2.1, 2.2.2.24.3.2.1.2.2.1.1, 2.2.2.24.3.2.1.2.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2771]] is shared by 3 nodes (2.2.2.24.2, 2.2.2.24.2.1, 2.2.2.24.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2875]] is shared by 3 nodes (2.2.2.24.2.2, 2.2.2.24.2.2.1, 2.2.2.24.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2879]] is shared by 3 nodes (2.2.2.24.2.2.2.1, 2.2.2.24.2.2.2.1.1, 2.2.2.24.2.2.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[2889]] is shared by 3 nodes (2.2.2.24.2.2.2.1.2.3, 2.2.2.24.2.2.2.1.2.3.1, 2.2.2.24.2.2.2.1.2.3.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[2998]] is shared by 3 nodes (2.2.2.25, 2.2.2.25.1, 2.2.2.25.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3007]] is shared by 3 nodes (2.2.2.25.1.2.1, 2.2.2.25.1.2.2, 2.2.2.25.1.2.2.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3018]] is shared by 3 nodes (2.2.2.25.1.2.2.2, 2.2.2.25.1.2.2.2.1, 2.2.2.25.1.2.2.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3038]] is shared by 6 nodes (2.2.2.25.1.2.2.2.2, 2.2.2.25.1.2.2.2.2.1, 2.2.2.25.1.2.2.2.2.1.1, 2.2.2.25.1.2.2.2.2.1.1.1, 2.2.2.25.1.2.2.2.2.1.1.1.1, 2.2.2.25.1.2.2.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3091]] is shared by 6 nodes (2.2.2.26, 2.2.2.26.1, 2.2.2.26.1.1, 2.2.2.26.1.2, 2.2.2.26.2, 2.2.2.26.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3103]] is shared by 3 nodes (2.2.2.26.1.2.1, 2.2.2.26.1.2.1.2, 2.2.2.26.1.2.1.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3125]] is shared by 3 nodes (2.2.2.26.1.2.2, 2.2.2.26.1.2.2.1, 2.2.2.26.1.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3135]] is shared by 6 nodes (2.2.2.26.1.2.2.1.2, 2.2.2.26.1.2.2.1.2.1, 2.2.2.26.1.2.2.1.2.1.2, 2.2.2.26.1.2.2.1.2.1.4, 2.2.2.26.1.2.2.1.2.2, 2.2.2.26.1.2.2.1.2.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3237]] is shared by 6 nodes (2.2.2.26.1.2.2.2, 2.2.2.26.1.2.2.2.1, 2.2.2.26.1.2.2.2.2, 2.2.2.26.1.2.2.2.3, 2.2.2.26.1.2.2.2.4, 2.2.2.26.1.2.2.2.5) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3007]] is shared by 5 nodes (2.2.2.25.2, 2.2.2.25.2.1, 2.2.2.25.2.2, 2.2.2.25.2.2.1, 2.2.2.25.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3038]] is shared by 5 nodes (2.2.2.25.2.2.2.2.1, 2.2.2.25.2.2.2.2.1.1, 2.2.2.25.2.2.2.2.1.1.1, 2.2.2.25.2.2.2.2.1.1.1.1, 2.2.2.25.2.2.2.2.1.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3060]] is shared by 3 nodes (2.2.2.25.2.2.2.2.2, 2.2.2.25.2.2.2.2.2.1, 2.2.2.25.2.2.2.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3062]] is shared by 3 nodes (2.2.2.25.2.2.2.2.3, 2.2.2.25.2.2.2.2.3.1, 2.2.2.25.2.2.2.2.3.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3091]] is shared by 4 nodes (2.2.2.26, 2.2.2.26.1, 2.2.2.26.1.1, 2.2.2.26.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3103]] is shared by 5 nodes (2.2.2.26.2, 2.2.2.26.2.1, 2.2.2.26.2.1.1, 2.2.2.26.2.1.2, 2.2.2.26.2.1.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3125]] is shared by 3 nodes (2.2.2.26.2.2, 2.2.2.26.2.2.1, 2.2.2.26.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3135]] is shared by 4 nodes (2.2.2.26.2.2.1.2, 2.2.2.26.2.2.1.2.1, 2.2.2.26.2.2.1.2.1.1, 2.2.2.26.2.2.1.2.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3195]] is shared by 4 nodes (2.2.2.26.2.2.1.2.1.4.5, 2.2.2.26.2.2.1.2.1.4.5.1, 2.2.2.26.2.2.1.2.1.4.5.2, 2.2.2.26.2.2.1.2.1.4.5.3) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3237]] is shared by 6 nodes (2.2.2.26.2.2.2, 2.2.2.26.2.2.2.1, 2.2.2.26.2.2.2.2, 2.2.2.26.2.2.2.3, 2.2.2.26.2.2.2.4, 2.2.2.26.2.2.2.5) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - pointer [[3241]] is shared by 4 nodes (2.2.2.27, 2.2.2.27.1, 2.2.2.27.1.1, 2.2.2.27.1.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3247]] is shared by 5 nodes (2.2.2.27.2.2, 2.2.2.27.2.2.1, 2.2.2.27.2.2.1.1, 2.2.2.27.2.2.1.1.1, 2.2.2.27.2.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3257]] is shared by 3 nodes (2.2.2.27.2.2.1.2, 2.2.2.27.2.2.1.2.1, 2.2.2.27.2.2.1.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
-- pointer [[3265]] is shared by 3 nodes (2.2.2.27.3.1, 2.2.2.27.3.1.1, 2.2.2.27.3.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3243]] is shared by 3 nodes (2.2.2.27.2, 2.2.2.27.2.1, 2.2.2.27.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3247]] is shared by 5 nodes (2.2.2.27.2.2.1, 2.2.2.27.2.2.1.1, 2.2.2.27.2.2.1.1.1, 2.2.2.27.2.2.1.1.1.1, 2.2.2.27.2.2.1.1.1.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3257]] is shared by 3 nodes (2.2.2.27.2.2.1.1.1.2, 2.2.2.27.2.2.1.1.1.2.1, 2.2.2.27.2.2.1.1.1.2.2) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3265]] is shared by 4 nodes (2.2.2.27.2.2.1.1.2, 2.2.2.27.2.2.1.2, 2.2.2.27.2.2.1.2.1, 2.2.2.27.2.2.1.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
+- pointer [[3275]] is shared by 3 nodes (2.2.2.27.2.2.1.2.2, 2.2.2.27.2.2.1.2.2.1, 2.2.2.27.2.2.1.2.2.1.1) — repeated-pointer collision, the extractor likely lost its cursor partway through this run
 - 2.1.1 'དང་པོ་དངོས་སུ་རྗོད་པའི་དོན་': announcing text names a 2-way division but the tree gives it 3 child(ren) — verify by hand which is right
 - 2.1.1.1 'དང་པོ་དགོས་པ་': announcing text names a 2-way division but the tree gives it 3 child(ren) — verify by hand which is right
 - 2.1.1.3.2.3.1.1 'དང་པོ་ཁྱད་པར་གྱི་གཞི་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.1.2.2 'གཉིས་པ་མཚན་ཉིད་གནས་པའི་རྟེན་མཚ': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.1.2 'གཞུང་གི་དོན་བཤད་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.1.2.1.2.1 'དང་པོ་གྲངས་ཅན་དག་སྒྲ་ལ་སོགས་པའ': announcing text names a 4-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.1.2.1.2.1.1 'དང་པོ་བརྟགས་ཤིང་དཔྱད་པ་རིགས་པའ': announcing text names a 4-way division but the tree gives it 2 child(ren) — verify by hand which is right
@@ -311,14 +240,17 @@ issues: 332
 - 2.2.2.6.1 'འབྲེལ་དགོད་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.7.2.1 'དང་པོ་འདུས་བྱས་ཀྱི་མཚན་ཉིད་ཡང་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.7.2.1.1.3.2.2.2.2 'གཉིས་པ་སྐྱེ་བས་གཞན་སྐྱེད་པ་དགག': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.7.2.1.1.3.2.2.2.2.1.2 'གཉིས་པ་བྱེ་བྲག་ཏུ་སྐྱེ་བཞིན་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.7.2.1.2.1 'དང་པོ་སྐྱེ་བ་དགག་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.8.2.1 'དང་པོ་ལས་དང་བྱེད་པ་པོ་རང་བཞིན་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.8.2.1.1.2 'གཉིས་པ་བྱེད་པོ་མ་ཡིན་པས་ལས་མ་ཡ': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.8.2.1.1.2.2.2 'གཉིས་པ་འདོད་པ་ལ་གནོད་པ་བརྗོད་པ': announcing text names a 4-way division but the tree gives it 3 child(ren) — verify by hand which is right
 - 2.2.2.10.1 'དང་པོ་འབྲེལ་དགོད་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.10.2.1.1 'དང་པོ་དེ་ཉིད་དང་གཞན་དུ་དཔྱད་པས': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.11.1 'དང་པོ་འབྲེལ་དགོད་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.14.2.2 'གཉིས་པ་འཐད་པས་བཤད་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.16.2.2.2 'གཉིས་པ་སོ་སོར་དགག་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.17.2.2.2 'གཉིས་པ་རང་བཞིན་ཡོད་པ་དགག་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.18.2.2 'གཉིས་པ་དེ་ཁོ་ན་ཉིད་ཀྱི་རང་བཞིན': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.19.2 'གཞུང་གི་དོན་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 - 2.2.2.19.2.1 'དང་པོ་དུས་རང་བཞིན་དུ་ཡོད་པ་ལ་ག': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
@@ -328,14 +260,15 @@ issues: 332
 - 2.2.2.21.2.1 'དང་པོ་གནོད་བྱེད་བརྗོད་པ་': announcing text names a 3-way division but the tree gives it 5 child(ren) — verify by hand which is right
 - 2.2.2.22 'དེ་བཞིན་གཤེགས་པ་བརྟག་པ་': announcing text names a 2-way division but the tree gives it 3 child(ren) — verify by hand which is right
 - 2.2.2.22.2.1.1 'དང་པོ་ཉེ་བར་ལེན་པ་པོ་དེ་བཞིན་ག': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
-- 2.2.2.23.3.1.2.1 'དང་པོ་ཕྱིན་ཅི་ལོག་དགག་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
-- 2.2.2.23.3.1.2.1.1.1 'དང་པོ་ཡུལ་ཅིར་ཡང་མ་གྲུབ་པས་མཚུ': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
-- 2.2.2.24 'འཕགས་པའི་བདེན་པ་བརྟག་པ་': announcing text names a 2-way division but the tree gives it 4 child(ren) — verify by hand which is right
-- 2.2.2.25.1.2.2.2.2.1.1 'དང་པོ་མྱང་འདས་དངོས་པོར་གྲུབ་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
-- 2.2.2.26.1.2.2.1 'དང་པོ་ལ་དེའི་མཚན་ཉིད་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
-- 2.2.2.26.1.2.2.1.2.1.1 'དང་པོ་སོ་སོའི་ངོ་བོ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
-- 2.2.2.27.3.1 'དང་པོ་བྱེ་བྲག་ཏུ་དགག་པ་': announcing text names a 4-way division but the tree gives it 2 child(ren) — verify by hand which is right
-- 2.2.2.27.3.1.2.1 'དང་པོ་མཐའ་ཡོད་མེད་དགག་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.23.2.1.2.2.1 'དང་པོ་ཕྱིན་ཅི་ལོག་དགག་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.23.2.1.2.2.1.1.1 'དང་པོ་ཡུལ་ཅིར་ཡང་མ་གྲུབ་པས་མཚུ': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.23.2.1.2.2.1.2 'གཉིས་པ་དེ་དག་ཏུ་འཛིན་པ་པོའི་གང': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.24 'འཕགས་པའི་བདེན་པ་བརྟག་པ་': announcing text names a 2-way division but the tree gives it 3 child(ren) — verify by hand which is right
+- 2.2.2.25.2.2.2.2.1.1 'དང་པོ་མྱང་འདས་དངོས་པོར་གྲུབ་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.25.2.2.2.2.1.1.1 'དང་པོ་དེ་གཉིས་སོ་སོར་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.26.2.2.1 'དང་པོ་རྟེན་འབྲེལ་གྱི་རང་བཞིན་ང': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.27.2.2.1.2 'གཉིས་པ་སྤྱི་ལ་བརྟེན་པའི་ལྟ་བ་ད': announcing text names a 4-way division but the tree gives it 2 child(ren) — verify by hand which is right
+- 2.2.2.27.2.2.1.2.2.1 'དང་པོ་མཐའ་ཡོད་མེད་དགག་པ་': announcing text names a 3-way division but the tree gives it 2 child(ren) — verify by hand which is right
 
 ## Notes (not counted as issues)
 
