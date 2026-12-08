@@ -100,8 +100,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 435.0322608947754,
-    "collapsed": true
+    "width": 435.0322608947754
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -219,8 +218,9 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "106342c3dc8c7c5e",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/temp/toc-tree-thad-pa-rgyan-user-edit-before-format.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/འཐད་པའི་རྒྱན། TOC Tree.md",
     "0-INBOX/temp/qc-try2.md",
@@ -249,7 +249,6 @@
     "0-INBOX/temp/TOC-thad-pa-rgyan/enumerations/chunk_024.md",
     "0-INBOX/temp/TOC-thad-pa-rgyan/enumerations/chunk_022.md",
     "0-INBOX/temp/TOC-thad-pa-rgyan/enumerations/chunk_020.md",
-    "0-INBOX/temp/TOC-thad-pa-rgyan/candidates/chunk_013.md",
     "0-INBOX/temp/TOC-thad-pa-rgyan/candidates/chunk_013.md.tmp.23304.53bc85074b5d",
     "0-INBOX/temp/TOC-thad-pa-rgyan/enumerations/chunk_023.md.tmp.23304.fb5c530497d7",
     "0-INBOX/temp/TOC-thad-pa-rgyan/candidates/chunk_003.md.tmp.23304.c7c7e74a40a8",
