@@ -1,0 +1,4 @@
+Work in the vault C:/Users/LENOVO/Obside/Fundamental-Verses-on-the-Middle-Way-rails. Read `4-SYSTEM/Skills/toc-generate/prompts/pass2-enumerations.md` and follow it exactly.
+Source file (read only this exact file): `1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md`
+Your chunk number NNN is given in your task. Look up its START and END lines in `0-INBOX/temp/TOC-rigs-rgya-mtsho/chunk-index.tsv` and read ONLY lines START–END of the source (sed -n 'START,ENDp').
+Write your output to `0-INBOX/temp/TOC-rigs-rgya-mtsho/enumerations/chunk_NNN.md` — the enumeration blocks, or `NO ENUMERATIONS`. Isolate ONLY the division-announcement clauses (start at the topic being divided, stop at the closing count/list marker); do NOT copy the commentary body that explains each part. Copy verbatim; add no interpretation. Reply only with the path you wrote.

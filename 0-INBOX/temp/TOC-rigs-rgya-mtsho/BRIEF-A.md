@@ -1,0 +1,4 @@
+Work in the vault C:/Users/LENOVO/Obside/Fundamental-Verses-on-the-Middle-Way-rails. Read `4-SYSTEM/Skills/toc-generate/prompts/pass1-candidates.md` and follow it exactly.
+Source file (read only this exact file): `1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md`
+Your chunk number NNN is given in your task. Look up its START and END lines in `0-INBOX/temp/TOC-rigs-rgya-mtsho/chunk-index.tsv` and read ONLY lines START–END of the source (sed -n 'START,ENDp' or the Read tool with offset=START / limit=END-START+1).
+Write your output to `0-INBOX/temp/TOC-rigs-rgya-mtsho/candidates/chunk_NNN.md`, starting with the line `<!-- chunk NNN | lines START–END | source: rigs-rgya-mtsho -->`, a blank line, then the candidate blocks — or `<!-- no candidates -->` if the prompt yields NO CANDIDATES. Do no other task; reply only with the path you wrote.
