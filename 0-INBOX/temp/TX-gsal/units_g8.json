@@ -1,0 +1,311 @@
+[
+   {
+      "first" : "24.1.1",
+      "last" : "24.1.4",
+      "line" : 5352,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.1.1"
+   },
+   {
+      "first" : "24.2.1",
+      "last" : "24.2.4",
+      "line" : 5377,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.1.2"
+   },
+   {
+      "first" : "24.3.1",
+      "last" : "24.5.2",
+      "line" : 5384,
+      "note" : "Quoted as one block; 4cd-5ab are re-quoted and explained at 5446-5456.",
+      "phrase" : null,
+      "toc" : "24.1.3"
+   },
+   {
+      "first" : "24.5.3",
+      "last" : "24.5.4",
+      "line" : 5464,
+      "note" : "5cd is quoted only inline in prose, running into 6a; cut mid-line.",
+      "phrase" : "དེ་སྐད་སྟོང་པ་ཉིད་སྨྲ་ན།",
+      "toc" : "24.1.4.2"
+   },
+   {
+      "first" : "24.6.1",
+      "last" : "24.6.4",
+      "line" : 5466,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.1.5"
+   },
+   {
+      "first" : "24.7.1",
+      "last" : "24.7.4",
+      "line" : 5473,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.2.1"
+   },
+   {
+      "first" : "24.8.1",
+      "last" : "24.8.4",
+      "line" : 5515,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.3.1"
+   },
+   {
+      "first" : "24.9.1",
+      "last" : "24.9.4",
+      "line" : 5543,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.3.2"
+   },
+   {
+      "first" : "24.10.1",
+      "last" : "24.10.4",
+      "line" : 5552,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.3.3"
+   },
+   {
+      "first" : "24.11.1",
+      "last" : "24.11.4",
+      "line" : 5559,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.3.4"
+   },
+   {
+      "first" : "24.12.1",
+      "last" : "24.12.4",
+      "line" : 5596,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.3.5"
+   },
+   {
+      "first" : "24.13.1",
+      "last" : "24.13.4",
+      "line" : 5605,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.4.1"
+   },
+   {
+      "first" : "24.14.1",
+      "last" : "24.14.4",
+      "line" : 5619,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.4.2.1"
+   },
+   {
+      "first" : "24.15.1",
+      "last" : "24.15.4",
+      "line" : 5632,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.4.3"
+   },
+   {
+      "first" : "24.16.1",
+      "last" : "24.16.4",
+      "line" : 5640,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.5.1"
+   },
+   {
+      "first" : "24.17.1",
+      "last" : "24.17.4",
+      "line" : 5647,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.5.1"
+   },
+   {
+      "first" : "24.18.1",
+      "last" : "24.18.4",
+      "line" : 5657,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.5.2"
+   },
+   {
+      "first" : "24.19.1",
+      "last" : "24.19.4",
+      "line" : 5678,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.5.3"
+   },
+   {
+      "first" : "24.20.1",
+      "last" : "24.20.4",
+      "line" : 5702,
+      "note" : "20ab quoted inline in prose, 20cd at 5704; whole stanza cut mid-line before 20a.",
+      "phrase" : "གལ་ཏེ་འདི་ཀུན་མི་སྟོང་ན།",
+      "toc" : "24.6.1"
+   },
+   {
+      "first" : "24.21.1",
+      "last" : "24.21.4",
+      "line" : 5709,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.2"
+   },
+   {
+      "first" : "24.22.1",
+      "last" : "24.22.4",
+      "line" : 5723,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.3"
+   },
+   {
+      "first" : "24.23.1",
+      "last" : "24.23.4",
+      "line" : 5730,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.4"
+   },
+   {
+      "first" : "24.24.1",
+      "last" : "24.24.4",
+      "line" : 5737,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.5"
+   },
+   {
+      "first" : "24.25.1",
+      "last" : "24.25.4",
+      "line" : 5744,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.6"
+   },
+   {
+      "first" : "24.26.1",
+      "last" : "24.26.4",
+      "line" : 5751,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.7.1"
+   },
+   {
+      "first" : "24.27.1",
+      "last" : "24.27.4",
+      "line" : 5758,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.7.2"
+   },
+   {
+      "first" : "24.28.1",
+      "last" : "24.28.4",
+      "line" : 5767,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.7.3"
+   },
+   {
+      "first" : "24.29.1",
+      "last" : "24.30.4",
+      "line" : 5774,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.8"
+   },
+   {
+      "first" : "24.31.1",
+      "last" : "24.31.4",
+      "line" : 5786,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.9.1"
+   },
+   {
+      "first" : "24.32.1",
+      "last" : "24.32.4",
+      "line" : 5798,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.6.9.2"
+   },
+   {
+      "first" : "24.33.1",
+      "last" : "24.33.4",
+      "line" : 5805,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.7.1"
+   },
+   {
+      "first" : "24.34.1",
+      "last" : "24.34.4",
+      "line" : 5812,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.7.2"
+   },
+   {
+      "first" : "24.35.1",
+      "last" : "24.35.4",
+      "line" : 5819,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.7.2"
+   },
+   {
+      "first" : "24.36.1",
+      "last" : "24.36.4",
+      "line" : 5826,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.7.3"
+   },
+   {
+      "first" : "24.37.1",
+      "last" : "24.37.4",
+      "line" : 5833,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.7.4"
+   },
+   {
+      "first" : "24.38.1",
+      "last" : "24.38.4",
+      "line" : 5840,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.7.5"
+   },
+   {
+      "first" : "24.39.1",
+      "last" : "24.39.4",
+      "line" : 5861,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.7.6"
+   },
+   {
+      "first" : "24.40.1",
+      "last" : "24.40.4",
+      "line" : 5868,
+      "note" : "",
+      "phrase" : null,
+      "toc" : "24.8.1"
+   },
+   {
+      "block" : "24-a",
+      "line" : 5889,
+      "phrase" : "སློབ་དཔོན་ཟླ་བ་གྲགས་པའི་ཞལ་སྔ་ནས་"
+   }
+]
