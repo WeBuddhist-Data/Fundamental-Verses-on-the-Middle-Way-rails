@@ -1,0 +1,22 @@
+[
+{"block":"0-1","line":208,"phrase":"དང་པོ་ནི། རྒྱ་གར་གྱི་སྐད་དུ་","toc":"2.1","note":"title explanation (meaning of the name); 0-1 and 0-2 share this spot"},
+{"block":"0-2","line":208,"phrase":"དང་པོ་ནི། རྒྱ་གར་གྱི་སྐད་དུ་","toc":"2.1","note":""},
+{"block":"0-3","line":230,"toc":"2.2","note":"translator's homage is not explained in the commentary; placed after the title explanation, before the text-meaning section"},
+{"first":"1.1.1","last":"1.2.4","line":230,"phrase":"དང་པོ་ནི། སློབ་དཔོན་གྱིས་","toc":"2.2.1","note":""},
+{"first":"1.3.1","last":"1.3.4","line":411,"phrase":"དང་པོ་ནི། དེ་ལ་སུ་དག་","toc":"2.2.2.2.1.1.1.1.1.1.1.1","note":""},
+{"first":"1.4.1","last":"1.4.4","line":587,"phrase":"དང་པོ་ནི། རང་སྡེ་","toc":"2.2.2.2.1.1.1.1.1.1.2.1","note":"verse is the opponents' objection, placed where it is presented"},
+{"first":"1.5.1","last":"1.5.4","line":609,"toc":"2.2.2.2.1.1.1.1.1.1.2.2","note":""},
+{"first":"1.6.1","last":"1.6.4","line":640,"toc":"2.2.2.2.1.1.1.1.1.2.1.1.1","note":""},
+{"first":"1.7.1","last":"1.7.4","line":665,"toc":"2.2.2.2.1.1.1.1.1.2.1.1.2","note":""},
+{"first":"1.8.1","last":"1.8.4","line":671,"toc":"2.2.2.2.1.1.1.1.1.2.1.2","note":""},
+{"first":"1.9.1","last":"1.9.4","line":679,"phrase":"དང་པོ་ནི། དངོས་པོ་རྣམས་","toc":"2.2.2.2.1.1.1.1.1.2.2.1","note":""},
+{"first":"1.10.1","last":"1.10.4","line":683,"toc":"2.2.2.2.1.1.1.1.1.2.2.2","note":""},
+{"first":"1.11.1","last":"1.11.4","line":691,"toc":"2.2.2.2.1.1.1.1.1.2.2.3","note":""},
+{"first":"1.12.1","last":"1.12.4","line":715,"toc":"2.2.2.2.1.1.1.1.1.2.2.4","note":""},
+{"first":"1.13.1","last":"1.13.4","line":717,"phrase":"དང་པོ་ནི། གལ་ཏེ་རྐྱེན་","toc":"2.2.2.2.1.1.1.1.1.2.3.1","note":""},
+{"first":"1.14.1","last":"1.14.4","line":719,"phrase":"ཅི་སྟེ་སྣམ་བུ་ལ་སོགས་པའི་","toc":"2.2.2.2.1.1.1.1.1.2.3.1","note":"same sa bcad node as 1.13 but explained in its own passage"},
+{"first":"1.15.1","last":"1.15.4","line":721,"toc":"2.2.2.2.1.1.1.1.1.2.3.2","note":""},
+{"first":"1.16.1","last":"1.16.2","line":730,"toc":"2.2.2.2.1.1.1.1.1.2.3.2","note":"stanza split across two nodes; line 3 straddles the split"},
+{"first":"1.16.3","last":"1.16.4","line":732,"toc":"2.2.2.2.1.1.1.1.1.2.3.3","note":"first words of line 3 (yod min) are glossed just before, on line 730"},
+{"block":"1-a","line":813,"phrase":"རྐྱེན་བརྟག་པ་ཞེས་བྱ་བ་","toc":"2.2.2.2.1.1.1.1.3","note":""}
+]
