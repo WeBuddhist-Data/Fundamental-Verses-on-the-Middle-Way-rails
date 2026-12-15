@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transcluded.md",
+                "file": "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ཚིག་གསལ།-transcluded"
+              "title": "རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།"
             }
           }
         ]
@@ -198,12 +198,13 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "fbaaa95627b0a089",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
-    "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transclusion-notes.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transcluded.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
+    "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transclusion-notes.md",
     "0-INBOX/temp/TX-gsal/sed6Fy91p",
     "0-INBOX/temp/TX-gsal/3sbHZUOb",
     "0-INBOX/temp/TX-gsal/units_g2.json",
@@ -234,7 +235,6 @@
     "228.md",
     "0-INBOX/temp/toc-tree-rigs-rgya-mtsho.md",
     "0-INBOX/temp/toc-enumerations-rigs-rgya-mtsho.md",
-    "0-INBOX/temp/toc-candidates-rigs-rgya-mtsho.md",
-    "0-INBOX/temp/TOC-rigs-rgya-mtsho/enumerations/chunk_009.md"
+    "0-INBOX/temp/toc-candidates-rigs-rgya-mtsho.md"
   ]
 }
