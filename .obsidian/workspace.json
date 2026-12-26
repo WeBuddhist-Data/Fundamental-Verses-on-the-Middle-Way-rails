@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 435.0322608947754
+    "width": 497.95361709594727
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,13 +161,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of README"
+              "title": "Outline"
             }
           },
           {
@@ -179,14 +179,23 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "1816eeb3e81bf4e9",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent Mode"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,8 +210,9 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "1ba766ce3c0ff2cf",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "1-SOURCES/Text/CpZH8Ryc",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/འཐད་པའི་རྒྱན།-transcluded.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transcluded.md",
@@ -237,7 +247,6 @@
     "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
     "0-INBOX/temp/TOC-rigs-rgya-mtsho/tree-before-shad.md",
     "228.md",
-    "0-INBOX/temp/toc-tree-rigs-rgya-mtsho.md",
-    "0-INBOX/temp/toc-enumerations-rigs-rgya-mtsho.md"
+    "0-INBOX/temp/toc-tree-rigs-rgya-mtsho.md"
   ]
 }
