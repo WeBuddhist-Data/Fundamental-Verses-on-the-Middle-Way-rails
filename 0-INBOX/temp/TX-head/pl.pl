@@ -1,0 +1,1 @@
+use strict; use warnings; binmode STDOUT,":utf8"; open my $h,"<:utf8",shift or die; my @L=<$h>; for my $r (@ARGV) { my ($a,$b,$n)=split /:/,$r; print "== $a-$b\n"; for ($a..$b) { my $x=$L[$_-1]; chomp $x; next unless $x=~/\S/; next if $x=~/^!\[\[/; print "$_: ",(length($x)>$n?substr($x,0,$n/2)." …… ".substr($x,-$n/2):$x),"\n" } }
