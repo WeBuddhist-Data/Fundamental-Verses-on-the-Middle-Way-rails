@@ -11,10 +11,17 @@
             "id": "1ba766ce3c0ff2cf",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།"
             }
           }
         ]
@@ -178,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -195,6 +203,7 @@
   },
   "active": "1ba766ce3c0ff2cf",
   "lastOpenFiles": [
+    "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/འཐད་པའི་རྒྱན།-transcluded.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transcluded.md",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
@@ -229,7 +238,6 @@
     "0-INBOX/temp/TOC-rigs-rgya-mtsho/tree-before-shad.md",
     "228.md",
     "0-INBOX/temp/toc-tree-rigs-rgya-mtsho.md",
-    "0-INBOX/temp/toc-enumerations-rigs-rgya-mtsho.md",
-    "0-INBOX/temp/toc-candidates-rigs-rgya-mtsho.md"
+    "0-INBOX/temp/toc-enumerations-rigs-rgya-mtsho.md"
   ]
 }
