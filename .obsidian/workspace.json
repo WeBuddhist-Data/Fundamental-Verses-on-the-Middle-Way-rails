@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།"
+              "title": "དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 497.95361709594727,
-    "collapsed": true
+    "width": 497.95361709594727
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -162,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -211,8 +210,12 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "1ba766ce3c0ff2cf",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "0-INBOX/TOC TREE",
+    "0-INBOX/temp/Untitled",
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md",
     "1-SOURCES/Commentaries/g3YxSlyD",
     "1-SOURCES/Text/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "1-SOURCES/Text/རྩ་བ། རིགས་པའི་རྒྱ་མཚོའི་ཚིགས་བཅད་ཕྱེད།.md",
@@ -232,8 +235,6 @@
     "0-INBOX/temp/TX-gsal/units_g9.json",
     "0-INBOX/temp/TX-gsal/sedwwgBDC",
     "0-INBOX/temp/TX-gsal/sed1KlhRM",
-    "0-INBOX/temp/TX-gsal/gen_g9.pl",
-    "0-INBOX/temp/TX-gsal/units_g5.json",
     "0-INBOX/temp/TX-gsal/BRIEF.md",
     "0-INBOX/temp/TX-gsal/source-snapshot.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ། TOC Tree.md",
@@ -243,11 +244,9 @@
     "0-INBOX/temp/TOC-tshig-gsal/source-snapshot.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ།-transcluded.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ།-transclusion-notes.md",
-    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རྩ་བ། རིགས་པའི་རྒྱ་མཚོའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/temp/TX-rigs/BRIEF.md",
     "0-INBOX/temp/TX-rigs/source-snapshot.md",
-    "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ། TOC Tree.md",
-    "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ། TOC review-notes.md"
+    "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ། TOC Tree.md"
   ]
 }
