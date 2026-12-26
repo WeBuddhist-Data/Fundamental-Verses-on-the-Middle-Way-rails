@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
+                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།"
+              "title": "དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
+                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,41 +212,41 @@
   },
   "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
-    "0-INBOX/TOC TREE",
-    "0-INBOX/temp/Untitled",
+    "0-INBOX/temp/TX-head/view.pl",
+    "0-INBOX/temp/TX-head/head2.pl",
+    "0-INBOX/temp/TX-head/jr1iBrh7",
+    "0-INBOX/temp/TX-head/sedjzuB47",
+    "0-INBOX/temp/TX-head/dp.pl",
+    "0-INBOX/temp/TX-head/show.pl",
+    "0-INBOX/temp/TX-head/sed7keJ4h",
+    "0-INBOX/temp/TX-head/abn6DjGU",
+    "0-INBOX/temp/TX-head/sedH7MNnZ",
+    "0-INBOX/temp/TX-head/tshig-preview.md",
+    "0-INBOX/temp/TX-head/tshig-report.tsv",
+    "0-INBOX/temp/TX-head/rigs-preview.md",
+    "0-INBOX/temp/TX-head/rigs-report.tsv",
+    "0-INBOX/temp/TX-head/thad-preview.md",
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
+    "0-INBOX/TOC TREE/ཚིག་གསལ། TOC Tree.md",
+    "0-INBOX/TOC TREE/རིགས་པའི་རྒྱ་མཚོ། TOC Tree.md",
+    "0-INBOX/TOC TREE/འཐད་པའི་རྒྱན། TOC Tree.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md",
-    "1-SOURCES/Commentaries/g3YxSlyD",
     "1-SOURCES/Text/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "1-SOURCES/Text/རྩ་བ། རིགས་པའི་རྒྱ་མཚོའི་ཚིགས་བཅད་ཕྱེད།.md",
-    "1-SOURCES/Commentaries/Rx89Hqmv",
     "1-SOURCES/Text/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
-    "1-SOURCES/Text/CpZH8Ryc",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/འཐད་པའི་རྒྱན།-transcluded.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transcluded.md",
-    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ།-transclusion-notes.md",
-    "0-INBOX/temp/TX-gsal/sed6Fy91p",
-    "0-INBOX/temp/TX-gsal/3sbHZUOb",
-    "0-INBOX/temp/TX-gsal/units_g2.json",
-    "0-INBOX/temp/TX-gsal/units_g9.json",
-    "0-INBOX/temp/TX-gsal/sedwwgBDC",
-    "0-INBOX/temp/TX-gsal/sed1KlhRM",
     "0-INBOX/temp/TX-gsal/BRIEF.md",
     "0-INBOX/temp/TX-gsal/source-snapshot.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/ཚིག་གསལ། TOC Tree.md",
     "0-INBOX/temp/TOC-tshig-gsal/tree-full.md",
     "0-INBOX/temp/TOC-tshig-gsal/tree-chapters-only.md",
     "0-INBOX/temp/TOC-tshig-gsal/BRIEF.md",
-    "0-INBOX/temp/TOC-tshig-gsal/source-snapshot.md",
-    "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ།-transcluded.md",
-    "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ།-transclusion-notes.md",
-    "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རྩ་བ། རིགས་པའི་རྒྱ་མཚོའི་ཚིགས་བཅད་ཕྱེད།.md",
-    "0-INBOX/temp/TX-rigs/BRIEF.md",
-    "0-INBOX/temp/TX-rigs/source-snapshot.md",
-    "0-INBOX/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།/རིགས་པའི་རྒྱ་མཚོ། TOC Tree.md"
+    "0-INBOX/temp/TOC-tshig-gsal/source-snapshot.md"
   ]
 }
