@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+                "file": "1-SOURCES/Text/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།"
+              "title": "རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+                "file": "1-SOURCES/Text/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,19 +210,23 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "1ba766ce3c0ff2cf",
   "lastOpenFiles": [
+    "1-SOURCES/Text/རྩ་བ། རིགས་པའི་རྒྱ་མཚོའི་ཚིགས་བཅད་ཕྱེད།.md",
+    "1-SOURCES/Text/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "1-SOURCES/Text/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+    "0-INBOX/temp/TX-head/ས་བཅད་ཐེ་ཚོམ་ཅན།.md",
+    "0-INBOX/temp/TX-head/doubt.pl",
+    "0-INBOX/temp/TX-head/verify.pl",
+    "0-INBOX/temp/TX-head/fix-tshig.mine.tsv",
+    "0-INBOX/temp/TX-head/fix2-tshig-A.tsv",
     "0-INBOX/temp/TX-head/fix2-tshig-B.tsv",
     "0-INBOX/temp/TX-head/review-thad-C.tsv",
     "0-INBOX/temp/TX-head/fix-thad.tsv",
     "0-INBOX/temp/TX-head/fix-thad-B.tsv",
     "0-INBOX/temp/TX-head/fix-thad-C.tsv",
     "0-INBOX/temp/TX-head/fix-thad-A.tsv",
-    "0-INBOX/temp/TX-head/review-tshig-B.tsv",
-    "0-INBOX/temp/TX-head/review-tshig-A.tsv",
-    "0-INBOX/temp/TX-head/fix-tshig.tsv",
-    "0-INBOX/temp/TX-head/QEfFa3Cs",
-    "0-INBOX/temp/TX-head/50VDbn1v",
     "0-INBOX/temp/TX-head/tshig-preview.md",
     "0-INBOX/temp/TX-head/rigs-preview.md",
     "0-INBOX/temp/TX-head/thad-preview.md",
@@ -230,11 +234,7 @@
     "0-INBOX/TOC TREE/ཚིག་གསལ། TOC Tree.md",
     "0-INBOX/TOC TREE/རིགས་པའི་རྒྱ་མཚོ། TOC Tree.md",
     "0-INBOX/TOC TREE/འཐད་པའི་རྒྱན། TOC Tree.md",
-    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md",
-    "1-SOURCES/Text/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
-    "1-SOURCES/Text/རྩ་བ། རིགས་པའི་རྒྱ་མཚོའི་ཚིགས་བཅད་ཕྱེད།.md",
-    "1-SOURCES/Text/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/འཐད་པའི་རྒྱན།-transcluded.md",
