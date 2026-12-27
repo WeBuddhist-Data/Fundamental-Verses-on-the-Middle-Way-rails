@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+                "file": "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།"
+              "title": "དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 371.5491065979004
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+                "file": "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,7 +191,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -212,9 +212,11 @@
   },
   "active": "bfd46e0ecef0fd61",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md",
     "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།.md",
     "1-SOURCES/Text/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བ།.md",
-    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།.md",
+    "1-SOURCES/Commentaries/uieihFV5",
     "Untitled 1.base",
     "Untitled.base",
     "1-SOURCES/Text/fXKd7ADQ",
@@ -223,7 +225,6 @@
     "0-INBOX/རྩ་བ། འཐད་པའི་རྒྱན་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/རྩ་བ། རིགས་པའི་རྒྱ་མཚོའི་ཚིགས་བཅད་ཕྱེད།.md",
     "0-INBOX/དབུ་མ་རྩ་བའི་འགྲེལ་པ་ཚིག་གསལ་བ་ཞེས་བྱ་བ།/རྩ་བ། ཚིག་གསལ་གྱི་ཚིགས་བཅད་ཕྱེད།.md",
-    "1-SOURCES/Commentaries/དབུ་མ་རྩ་བའི་ཚིག་ལེའུར་བྱས་པ་ཤེས་རབ་ཅེས་བྱ་བའི་རྣམ་བཤད་རིགས་པའི་རྒྱ་མཚོ།.md",
     "0-INBOX/TOC TREE/འཐད་པའི་རྒྱན། TOC Tree.md",
     "0-INBOX/དབུ་མ་རྩ་བ་ཤེས་རབ་ཀྱི་འགྲེལ་བ་འཐད་པའི་རྒྱན།/Untitled",
     "0-INBOX/TOC TREE/ཚིག་གསལ། TOC Tree.md",
@@ -237,7 +238,6 @@
     "0-INBOX/temp/TX-head/doubt.pl",
     "0-INBOX/temp/TX-head/verify.pl",
     "0-INBOX/temp/TX-head/fix-tshig.mine.tsv",
-    "0-INBOX/temp/TX-head/fix2-tshig-A.tsv",
     "0-INBOX/temp/TX-head/tshig-preview.md",
     "0-INBOX/temp/TX-head/rigs-preview.md",
     "0-INBOX/temp/TX-head/thad-preview.md",
